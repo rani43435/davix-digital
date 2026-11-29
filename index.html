@@ -3,281 +3,457 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Davix Digital · 3D Motion Designer</title>
-<meta name="description" content="Davix Digital — Frankfurt-based 3D motion designer. High-end product visualization and cinematic animation.">
-<meta property="og:title" content="Davix Digital · 3D Motion Designer">
-<meta property="og:description" content="High-end product visualization and cinematic animation for automotive, horology and fragrance brands. Frankfurt based, available for work.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111315'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<title>Davix Digital · 3D Designer</title>
+<meta name="description" content="Davix Digital — David, Frankfurt-based 3D designer. High-end product visualization and cinematic animation for automotive, horology and fragrance brands.">
+<meta property="og:title" content="Davix Digital · 3D Designer">
+<meta property="og:description" content="High-end product visualization and cinematic animation. Frankfurt based, available for work.">
+<meta property="og:image" content="https://rani43435.github.io/davix-digital/c/amg.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23010205'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Mr+Dafoe&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, premium, engineered — a model page, not a showreel
-   IDEA: the designer is the "model line"; categories are variants with key figures
-   PICTURE: one studio-lit 3D object filling the hero, turning as you scroll
-   COLOUR and TYPE: white / #F5F5F7, ink #111315, grey #6E737B, hairlines; Inter 400/500/600, tabular numbers
-   LAYOUT: full-bleed hero, variant rail, metrics split, spec tabs, contact, footer */
-:root{color-scheme:light;--bg:#fff;--soft:#F5F5F7;--ink:#111315;--mute:#6E737B;--line:#E5E7EB;--max:1440px;--gut:clamp(20px,3.4vw,48px)}
+/* Layout and rhythm follow the reference model page section by section:
+   hero (video + script name + side-profile model) → key figures → script title + story collage →
+   highlights slider → package card → detail explorer → full-bleed film → dark tabbed performance →
+   split feature → dark "hold to play" card → 2×2 image cards → wide feature card → compare slider →
+   accordion + two cards → black footer. All media is David's own work. */
+:root{color-scheme:light;--ink:#010205;--light:#FAFBFF;--grey:#EEEFF2;--grey2:#D8D8DB;--mute:#6B6D70;--dark:#0E0E12;--card-dark:#212225;--max:1680px;--gut:clamp(16px,4.2vw,64px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{overflow-x:clip}body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Inter,"Arial Narrow",Arial,sans-serif;font-weight:400;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.num,.kv dd,.fig b{font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-weight:400;margin:0;letter-spacing:-.01em;text-wrap:balance}
 .wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gut)}
-.sec{padding-block:clamp(72px,9vw,140px)}
-.label{font-size:13px;color:var(--mute);letter-spacing:.01em}
-h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(2.6rem,6vw,5rem)}
-h2{font-size:clamp(2rem,4vw,3.25rem)}
-h3{font-size:1.5rem;font-weight:500;letter-spacing:-.01em}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:4px;font-weight:500;font-size:15px;transition:background .2s,border-color .2s}
-.btn .ar{transition:transform .25s ease-out}
-.btn:hover .ar,.tlink:hover .ar{transform:translateX(4px)}
-.pri{background:var(--ink);color:#fff}.pri:hover{background:#2a2d31}
-.sec-btn{border:1px solid var(--ink)}.sec-btn:hover{background:rgba(17,19,21,.06)}
-.tlink{display:inline-flex;align-items:center;gap:8px;font-weight:500;min-height:44px}
-.tlink .ar{transition:transform .25s ease-out}
-:focus-visible{outline:2px solid #0A58CA;outline-offset:3px}
+.h1{font-size:clamp(2.4rem,3.9vw,3.5rem);line-height:1.23}
+.h2{font-size:clamp(2rem,3vw,2.7rem);line-height:1.26}
+.h3{font-size:clamp(1.5rem,2.3vw,2.08rem);line-height:1.3}
+.h4{font-size:1.27rem;line-height:1.42}
+.script{font-family:"Mr Dafoe",cursive;font-weight:400;letter-spacing:0;line-height:.9}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:56px;padding:0 26px;border-radius:12px;font-size:16px;white-space:nowrap;transition:background .2s,color .2s}
+.b-dark{background:var(--ink);color:#fff}.b-dark:hover{background:#2b2c30}
+.b-grey{background:var(--grey);color:var(--ink)}.b-grey:hover{background:var(--grey2)}
+.b-glass{background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}.b-glass:hover{background:rgba(255,255,255,.3)}
+.b-light{background:#fff;color:var(--ink)}.b-light:hover{background:var(--grey)}
+.media{position:relative;overflow:hidden;background:#111}
+.media video,.media img{width:100%;height:100%;object-fit:cover}
+.r32{border-radius:32px}.r8{border-radius:8px}
+.pp{position:absolute;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2);backdrop-filter:blur(12px);display:grid;place-items:center;z-index:3}
+.pp svg{width:16px;height:16px;fill:#fff}
+:focus-visible{outline:2px solid #1A44EA;outline-offset:3px}
+.small{font-size:12px;color:var(--mute);line-height:1.5}
 
-/* nav */
-.nav{position:fixed;inset:0 0 auto;z-index:50;height:72px;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-.nav.solid{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-color:var(--line)}
-.nav .wrap{height:100%;display:flex;align-items:center;gap:20px}
-.burger{width:44px;height:44px;display:grid;place-items:center;margin-left:-10px}
-.burger span{display:block;width:20px;height:1.5px;background:var(--ink);box-shadow:0 6px 0 var(--ink),0 -6px 0 var(--ink)}
-.brand{font-weight:600;letter-spacing:-.01em;font-size:17px}
-.links{margin-left:auto;display:flex;align-items:center;gap:28px;font-size:15px}
-.links a:not(.pill):hover{color:var(--mute)}
-.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;background:#fff}
-.pill i{width:7px;height:7px;border-radius:50%;background:#1f9d55}
-@media(max-width:760px){.links a:not(.pill){display:none}}
+/* top bar over hero */
+.top{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+.top .wrap{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;height:44px}
+.menu-btn i{width:18px;height:12px;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor;position:relative}
+.menu-btn i::after{content:"";position:absolute;left:0;right:0;top:4px;border-top:1.5px solid currentColor}
+.wordmark{font-size:18px;letter-spacing:.42em;font-weight:500;text-indent:.42em;white-space:nowrap}
+.top .right{justify-self:end;display:flex;gap:18px;align-items:center}
+.top .right a{display:grid;place-items:center;width:40px;height:40px}
+.top svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5}
+
+/* sticky sub nav (appears after hero) */
+.sub{position:fixed;inset:0 0 auto;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(16px);transform:translateY(-100%);transition:transform .35s ease}
+.sub.on{transform:none}
+.sub .wrap{height:60px;display:flex;align-items:center;gap:28px;font-size:14px}
+.sub .name{font-size:16px}
+.sub .sw{position:relative;height:60px;display:flex;align-items:center}
+.sub .sw::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ink)}
+.sub nav{margin-left:auto;display:flex;gap:26px}
+.sub nav a:hover,.sub .sw:hover{color:var(--mute)}
+@media(max-width:760px){.sub nav a:not(:last-child){display:none}.sub .sw{display:none}}
 
 /* drawer */
 .drawer{position:fixed;inset:0;z-index:60;pointer-events:none}
-.drawer .veil{position:absolute;inset:0;background:rgba(17,19,21,.35);opacity:0;transition:opacity .3s}
-.drawer .panel{position:absolute;inset:0 auto 0 0;width:min(420px,88vw);background:#fff;transform:translateX(-100%);transition:transform .4s cubic-bezier(.2,.7,.2,1);padding:24px var(--gut);display:flex;flex-direction:column;gap:8px}
+.drawer .veil{position:absolute;inset:0;background:rgba(1,2,5,.45);opacity:0;transition:opacity .3s}
+.drawer .panel{position:absolute;inset:0 auto 0 0;width:min(460px,90vw);background:#fff;transform:translateX(-100%);transition:transform .45s cubic-bezier(.2,.7,.2,1);padding:28px var(--gut);overflow:auto}
 .drawer.open{pointer-events:auto}.drawer.open .veil{opacity:1}.drawer.open .panel{transform:none}
-.panel .close{align-self:flex-start;width:44px;height:44px;font-size:26px;margin:0 0 24px -10px}
-.panel a{display:flex;justify-content:space-between;align-items:center;font-size:1.6rem;font-weight:500;letter-spacing:-.01em;padding:14px 0;border-bottom:1px solid var(--line)}
-.panel a small{font-size:13px;color:var(--mute);font-weight:400}
+.panel .x{width:44px;height:44px;font-size:28px;margin:-6px 0 28px -10px}
+.panel a{display:flex;justify-content:space-between;align-items:center;font-size:1.6rem;padding:14px 0}
+.panel a span{font-size:14px;color:var(--mute)}
 
 /* hero */
-.hero{position:relative;height:100svh;min-height:620px;background:linear-gradient(180deg,#F5F5F7 0%,#E9EBEE 100%);overflow:hidden}
-.hero model-viewer{position:absolute;inset:6% 0 22% 0;width:100%;height:auto;--poster-color:transparent;background:transparent}
-.hero .copy{position:absolute;left:0;right:0;bottom:64px}
-.hero .copy .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px}
-.hero p.sub{font-size:clamp(1rem,1.4vw,1.2rem);color:#3b3f45;margin:14px 0 0;max-width:34ch}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.meta{position:absolute;left:0;right:0;bottom:0;border-top:1px solid rgba(17,19,21,.08);font-size:13px;color:var(--mute)}
-.meta .wrap{height:44px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.hint{display:flex;align-items:center;gap:8px}
-.hint i{width:1px;height:16px;background:var(--mute);animation:hint 2s infinite}
-@keyframes hint{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.hero{position:relative;background:#fff;overflow:hidden}
+.hero .stage{position:relative;height:min(50vw,760px);min-height:420px}
+.hero .bg{position:absolute;inset:0 0 27% 0;overflow:hidden;background:#000}
+.hero .bg video{width:100%;height:100%;object-fit:cover;opacity:.7;filter:blur(1.5px) saturate(.9);transform:scale(1.03)}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 70%,rgba(0,0,0,.25) 100%)}
+.hero .name-script{position:absolute;left:0;right:0;top:9%;text-align:center;color:#fff;font-size:clamp(6rem,17vw,15rem);z-index:2;pointer-events:none;transform:rotate(-4deg)}
+.hero model-viewer{position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:min(96vw,1400px);height:74%;z-index:3;background:transparent;--poster-color:transparent}
+.hero .pp{bottom:calc(27% + 20px)}
+.hero .info{text-align:center;padding:12px var(--gut) 0}
+.chip{display:inline-block;background:var(--grey);border-radius:6px;padding:2px 10px;font-size:14px;margin:8px 0 14px}
+.price{font-size:14px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;align-items:center}
+.price i{width:1px;height:16px;background:var(--grey2)}
+.hero .btns{justify-content:center;margin:32px 0 20px}
+.hero .small{text-align:center;padding:0 var(--gut) 8px}
 
-/* variants */
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:48px}
-.head p{margin:12px 0 0;color:var(--mute);max-width:52ch}
-.rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
-.card{display:flex;flex-direction:column;border:1px solid transparent;border-radius:6px;transition:border-color .25s,box-shadow .25s;padding-bottom:8px}
-.card:hover{border-color:var(--line);box-shadow:0 10px 30px -18px rgba(17,19,21,.25)}
-.card model-viewer{width:100%;aspect-ratio:4/3.4;height:auto;background:var(--soft);border-radius:6px 6px 0 0;--poster-color:var(--soft)}
-.card .body{padding:22px 18px 10px;display:flex;flex-direction:column;flex:1}
-.card .body>p{margin:6px 0 22px;color:var(--mute);font-size:14px}
-.figs{display:grid;gap:14px;margin:0 0 26px;padding:18px 0 0;border-top:1px solid var(--line)}
-.fig span{display:block;font-size:12px;color:var(--mute)}
-.fig b{font-weight:500;font-size:1.3rem;letter-spacing:-.01em}
-.card .acts{margin-top:auto;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
-.card .pri{width:100%;justify-content:center}
-.rnav{display:none;gap:8px}
-.rnav button{width:44px;height:44px;border:1px solid var(--line);border-radius:50%}
-@media(max-width:1100px){
-  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--gut)*-1);padding-inline:var(--gut);scrollbar-width:none;gap:16px}
-  .rail::-webkit-scrollbar{display:none}
-  .card{flex:0 0 min(78vw,320px);scroll-snap-align:start}
-  .rnav{display:flex}
-}
+/* key figures */
+.figs{padding:clamp(80px,9vw,140px) 0}
+.figs .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.fig{margin-bottom:44px}
+.fig .n{font-size:clamp(3rem,4.2vw,3.5rem);line-height:1}
+.fig .n small{font-size:1.27rem;margin-left:6px}
+.fig .l{font-size:14px;margin-top:8px;max-width:30ch}
+.figs model-viewer{width:100%;aspect-ratio:4/3;height:auto;background:transparent;--poster-color:transparent}
+@media(max-width:900px){.figs .grid{grid-template-columns:1fr}.figs model-viewer{order:-1}}
 
-/* metrics */
-.metrics{background:var(--soft)}
-.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px;margin:44px 0 36px}
-.kpi b{display:block;font-size:clamp(2.4rem,4.4vw,3.6rem);font-weight:500;letter-spacing:-.03em;line-height:1}
-.kpi b sup{font-size:.4em;font-weight:500;vertical-align:top;margin-left:4px;letter-spacing:0}
-.kpi span{display:block;margin-top:10px;color:var(--mute);font-size:14px}
-.split model-viewer{width:100%;aspect-ratio:1/1;height:auto;max-height:680px;background:transparent;--poster-color:transparent}
-.links2{display:flex;gap:28px;flex-wrap:wrap}
-@media(max-width:860px){.split{grid-template-columns:1fr}.split model-viewer{order:-1;max-height:440px}}
+/* script title + story */
+.title-script{text-align:center;font-size:clamp(5rem,10vw,9rem);margin:clamp(40px,6vw,90px) 0 clamp(16px,2vw,28px);transform:rotate(-3deg)}
+.story{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.story .big{grid-column:1/-1;aspect-ratio:16/7}
+.story .txt{grid-column:2/7;padding-top:clamp(40px,6vw,100px)}
+.story .txt p{margin:24px 0 0;max-width:46ch}
+.story .tall{grid-column:8/13;aspect-ratio:9/13;margin-top:-120px;z-index:2}
+.story .low{grid-column:2/9;aspect-ratio:16/10;margin-top:-180px}
+@media(max-width:900px){.story .txt,.story .tall,.story .low{grid-column:1/-1;margin-top:0}.story .tall{aspect-ratio:4/5}}
 
-/* specs */
-.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin:36px 0 8px;scrollbar-width:none}
-.tabs button{flex:none;min-height:48px;padding:0 18px;font-size:15px;color:var(--mute);border-bottom:2px solid transparent;margin-bottom:-1px}
-.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink);font-weight:500}
-.kvbox{transition:height .25s ease-out;overflow:hidden}
-.kv{margin:0;transition:opacity .25s}
-.kv div{display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
-.kv dt{color:var(--mute)}.kv dd{margin:0;text-align:right;font-weight:500}
-.specs .split{grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:start}
-.specs model-viewer{background:var(--soft);border-radius:6px;aspect-ratio:1/1;max-height:600px}
-@media(max-width:860px){.specs .split{grid-template-columns:1fr}}
+/* highlights slider */
+.sec{padding:clamp(80px,9vw,140px) 0 0}
+.center{text-align:center}
+.rail-head{display:flex;justify-content:flex-end;gap:8px;margin:24px 0 16px}
+.arrow{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;transition:background .2s}
+.arrow:hover{background:var(--grey)}
+.arrow svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5}
+.rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:var(--gut);scroll-padding-inline:var(--gut)}
+.rail::-webkit-scrollbar{display:none}
+.hl{flex:0 0 min(74vw,1080px);aspect-ratio:16/9;scroll-snap-align:start;color:var(--light)}
+.hl .cap{position:absolute;left:0;right:0;bottom:0;padding:clamp(20px,3vw,40px);background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,0));z-index:2}
+.hl .cap p{margin:8px 0 0;max-width:56ch;font-size:15px}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:20px}
+.dots i{width:6px;height:6px;border-radius:3px;background:var(--grey2);transition:width .3s,background .3s}
+.dots i.on{width:20px;background:var(--ink)}
+@media(max-width:700px){.hl{flex-basis:86vw;aspect-ratio:4/5}}
 
-/* contact + footer */
-.contact{border-top:1px solid var(--line)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
-.contact p{color:var(--mute);margin:16px 0 0;max-width:44ch}
-.cbox{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.cbox .mail{font-size:clamp(1.2rem,2vw,1.6rem);font-weight:500;letter-spacing:-.01em;border-bottom:1px solid var(--ink);padding-bottom:4px}
-@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
-footer{background:var(--soft);font-size:14px}
-.fcols{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:32px;padding-block:64px 48px}
-.fcols h4{margin:0 0 14px;font-size:13px;font-weight:500;color:var(--mute)}
-.fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.fcols a:hover{color:var(--mute)}
-.fbot{border-top:1px solid var(--line);padding-block:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--mute);font-size:13px}
-@media(max-width:760px){.fcols{grid-template-columns:1fr 1fr}.fcols>div:first-child{grid-column:1/-1}}
+/* package card */
+.pkg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--grey);border-radius:32px;overflow:hidden;margin-top:clamp(80px,9vw,140px)}
+.pkg .media{aspect-ratio:16/10;border-radius:0}
+.pkg .txt{padding:clamp(28px,4vw,64px);align-self:center}
+.pkg p{margin:16px 0 28px}
+@media(max-width:900px){.pkg{grid-template-columns:1fr}}
 
-/* projects */
-.projects{padding-top:0}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:-20px 0 32px}
-.chips button{min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--mute)}
-.chips button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 20px}
-.tile{display:block}.tile.hide{display:none}
-.tile .im{overflow:hidden;border-radius:6px;background:var(--soft);aspect-ratio:4/3}
-.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.tile:hover img{transform:scale(1.04)}
-.tile h3{font-size:1.05rem;margin:14px 0 4px}
-.tile p{margin:0;font-size:13px;color:var(--mute)}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}}
-.card .imw{overflow:hidden;border-radius:6px 6px 0 0;background:var(--soft)}
-.card .cover{width:100%;aspect-ratio:4/3.4;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.card:hover .cover{transform:scale(1.04)}
-.shot{margin:0}.shot img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;display:block}
-.shot figcaption{font-size:13px;color:var(--mute);margin-top:12px}
-.about{color:var(--mute);margin:18px 0 0;max-width:46ch}
-/* reveal */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease-out,transform .5s ease-out}
+/* detail explorer */
+.explore{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px;margin-top:40px}
+.viewer{aspect-ratio:16/9}
+.viewer .tag{position:absolute;left:28px;top:20px;z-index:2;color:#fff;font-size:clamp(2.4rem,4vw,3.6rem)}
+.viewer .nav2{position:absolute;inset:auto 20px 20px 20px;display:flex;justify-content:space-between;z-index:2}
+.viewer .nav2 button{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.22);backdrop-filter:blur(12px);display:grid;place-items:center}
+.viewer .nav2 svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:1.6}
+.viewer .vt{position:absolute;left:28px;bottom:76px;z-index:2;color:#fff;font-size:1.27rem;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.side{display:flex;flex-direction:column;gap:12px}
+.box{background:#fff;border:1px solid var(--grey2);border-radius:12px;padding:16px}
+.box h4{margin:0 0 12px;font-weight:400;font-size:14px;display:flex;justify-content:space-between}
+.sw-row{display:flex;flex-wrap:wrap;gap:8px}
+.sw-row button{height:36px;padding:0 12px;border-radius:8px;background:var(--grey);font-size:14px}
+.sw-row button[aria-pressed=true]{background:var(--ink);color:#fff}
+.thumbs{position:relative;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin-top:12px;padding:4px 2px}
+.thumbs button{flex:0 0 112px;aspect-ratio:4/3;border-radius:8px;overflow:hidden;outline:2px solid transparent;outline-offset:2px}
+.thumbs button[aria-current=true]{outline-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.explore-foot{text-align:center;margin-top:28px}
+.explore-foot p{font-size:14px;margin:0 0 16px}
+@media(max-width:1000px){.explore{grid-template-columns:1fr}.side{flex-direction:row;flex-wrap:wrap}.side .box{flex:1 1 260px}}
+
+/* full-bleed film */
+.film{aspect-ratio:16/8;margin-top:clamp(80px,9vw,140px)}
+
+/* dark performance */
+.dark{background:#000;color:var(--light);margin-top:clamp(80px,9vw,140px);padding-bottom:clamp(60px,7vw,100px)}
+.dark .lead{aspect-ratio:16/7;border-radius:0;position:relative}
+.dark .lead::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(0deg,#000,rgba(0,0,0,0))}
+.dark .intro{text-align:center;max-width:820px;margin:-90px auto 0;position:relative;z-index:2;padding:0 var(--gut)}
+.dark .intro p{margin:20px 0 0;color:#C9CACF}
+.tabs{display:flex;gap:8px;margin:48px 0 24px;flex-wrap:wrap}
+.tabs button{height:36px;padding:3px 12px;border-radius:6px;font-size:16px;color:var(--light);background:rgba(255,255,255,.08)}
+.tabs button[aria-selected=true]{background:var(--light);color:var(--ink)}
+.drail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.drail::-webkit-scrollbar{display:none}
+.dcard{flex:0 0 min(44vw,640px);scroll-snap-align:start;background:var(--card-dark);border-radius:32px;overflow:hidden;min-height:460px;display:flex;flex-direction:column}
+.dcard .pad{padding:clamp(24px,3vw,40px)}
+.dcard .num{font-size:clamp(3.4rem,5vw,4.6rem);line-height:1}
+.dcard .num small{font-size:1.27rem;margin-left:6px}
+.dcard .lab{font-size:14px;color:#B0B1B6;margin:6px 0 22px}
+.dcard p{color:#C9CACF;margin:0}
+.dcard .media{flex:1;min-height:260px;border-radius:0}
+.dcard.img .pad{margin-top:auto}
+@media(max-width:800px){.dcard{flex-basis:84vw}}
+.dark .dots i{background:#3A3B3F}.dark .dots i.on{background:var(--light)}
+.dark .small{color:#8A8B90;text-align:center;margin-top:24px}
+
+/* split feature */
+.split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);align-items:center}
+.split .media{aspect-ratio:4/3}
+.split p{margin:20px 0 0}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+
+/* hold to play */
+.hold{background:var(--dark);color:var(--light);border-radius:32px;overflow:hidden;position:relative;min-height:640px;text-align:center;padding:clamp(40px,5vw,72px) var(--gut) 0;margin-top:clamp(80px,9vw,140px)}
+.hold p{color:#C9CACF;margin:16px 0 0}
+.hold .scr{position:relative;max-width:900px;margin:40px auto 0;aspect-ratio:16/9;border-radius:24px 24px 0 0;overflow:hidden;background:#000}
+.hold .scr video{width:100%;height:100%;object-fit:cover;opacity:.35;transition:opacity .4s}
+.hold.playing .scr video{opacity:1}
+.hold .gauge{position:absolute;inset:0;display:grid;place-items:center;z-index:2;pointer-events:none;transition:opacity .3s}
+.hold.playing .gauge{opacity:0}
+.gauge b{display:block;font-size:4.6rem;font-weight:400;line-height:1}
+.gauge span{font-size:14px;color:#C9CACF}
+.hold .press{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:3;height:56px;padding:0 28px;border-radius:12px;background:#fff;color:var(--ink);user-select:none;-webkit-user-select:none;touch-action:none}
+
+/* 2x2 image cards */
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1240px;margin:40px auto 0}
+.qc{aspect-ratio:4/3;color:var(--light)}
+.qc .cap{position:absolute;inset:auto 0 0 0;padding:28px;z-index:2;background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,0))}
+.qc .cap .h4{margin-bottom:16px}
+@media(max-width:700px){.quad{grid-template-columns:1fr}}
+.lead-p{max-width:620px;margin:16px auto 0;text-align:center}
+
+/* wide feature card */
+.wide{aspect-ratio:16/8;max-width:1240px;margin:clamp(80px,9vw,140px) auto 0;color:var(--light)}
+.wide .cap{position:absolute;left:0;top:0;bottom:0;width:min(520px,100%);padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:flex-end;z-index:2;background:linear-gradient(90deg,rgba(0,0,0,.6),rgba(0,0,0,0))}
+.wide .cap p{margin:12px 0 24px}
+@media(max-width:700px){.wide{aspect-ratio:4/5}}
+
+/* compare */
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:10px;background:var(--grey);margin:14px 0 8px}
+.seg button{height:36px;padding:0 14px;border-radius:7px;font-size:14px}
+.seg button[aria-pressed=true]{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.cmp{flex:0 0 min(80vw,368px);scroll-snap-align:start;border:1px solid var(--grey2);border-radius:12px;padding:0 0 20px;overflow:hidden;display:flex;flex-direction:column}
+.cmp .media{aspect-ratio:4/3;border-radius:0}
+.cmp .in{padding:18px 20px 0;display:flex;flex-direction:column;flex:1}
+.cmp .sub2{font-size:14px;color:var(--mute);margin:4px 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.tags span{font-size:12px;background:var(--grey);border-radius:4px;padding:2px 8px}
+.tags span:first-child{background:var(--ink);color:#fff}
+.kv{border-top:1px solid var(--grey2);padding:14px 0}
+.kv b{display:block;font-weight:400;font-size:1.27rem}
+.kv span{font-size:12px;color:var(--mute)}
+.cmp .btn{width:100%;margin-top:10px}
+.cmp .mt{margin-top:auto}
+.cmp-foot{text-align:center;margin-top:28px}
+.cmp-foot p{margin:0 0 14px}
+
+/* accordion + cards */
+.acc{max-width:720px;margin:32px auto 0;display:grid;gap:8px}
+.acc details{background:var(--grey);border-radius:12px}
+.acc summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;gap:12px;align-items:center;font-size:15px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::before{content:"";width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+.acc details[open] summary::before{transform:rotate(45deg)}
+.acc .body{padding:0 18px 18px 38px;font-size:15px;color:#3b3d42}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1240px;margin:clamp(60px,7vw,100px) auto 0}
+.duo .qc{aspect-ratio:4/4.6}
+@media(max-width:700px){.duo{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#000;color:var(--light);margin-top:clamp(80px,9vw,140px);font-size:14px}
+.totop{display:flex;flex-direction:column;align-items:center;gap:6px;padding:48px 0 40px}
+.totop svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5}
+.region{border-top:1px solid #2a2b2f;padding:28px 0;color:#B0B1B6}
+.region b{font-weight:400;color:var(--light)}
+.fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;padding:32px 0 56px;border-top:1px solid #2a2b2f}
+.fcols h5{margin:0 0 16px;font-weight:400;font-size:14px;color:#B0B1B6}
+.fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fcols a:hover{color:#B0B1B6}
+.legal{border-top:1px solid #2a2b2f;padding:24px 0 40px;color:#8A8B90;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}
+@media(max-width:800px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.92);display:none;place-items:center;padding:24px}
+.lb.on{display:grid}
+.lb video{max-width:min(1400px,100%);max-height:86vh;border-radius:12px}
+.lb .x{position:absolute;top:16px;right:20px;color:#fff;font-size:32px;width:48px;height:48px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media(max-width:700px){.hero .stage{height:78vw;min-height:0}.hero .bg{bottom:30%}.hero model-viewer{height:70%;bottom:0}.hero .pp{bottom:calc(30% + 12px)}.top .wordmark{font-size:12px;letter-spacing:.24em;text-indent:.24em}.top .right a:first-child{display:none}.hero .pp{top:84px;bottom:auto!important}.menu-btn span{display:none}.hero .btns .btn{flex:1 1 100%}}
 </style>
 </head>
 <body>
 
-<header class="nav" id="nav">
-  <div class="wrap">
-    <button class="burger" id="openMenu" aria-label="Open menu"><span></span></button>
-    <a class="brand" href="#top">Davix Digital</a>
-    <nav class="links">
-      <a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
-      <a class="pill" href="#contact"><i></i>Available for work</a>
-    </nav>
-  </div>
-</header>
+<div class="sub" id="sub"><div class="wrap">
+  <a class="name" href="#top">Davix Digital</a>
+  <a class="sw" href="#work">Switch category</a>
+  <nav><a href="#work">Work</a><a href="#compare">Compare films</a><a href="#contact">Contact</a></nav>
+</div></div>
 
 <div class="drawer" id="drawer" aria-hidden="true">
   <div class="veil" data-close></div>
-  <aside class="panel" role="dialog" aria-label="Categories">
-    <button class="close" data-close aria-label="Close menu">×</button>
-    <p class="label">Work categories</p>
-    <div id="menuList"></div>
+  <aside class="panel" role="dialog" aria-label="Menu">
+    <button class="x" data-close aria-label="Close menu">×</button>
+    <a href="#work" data-close>Work <span>25 projects</span></a>
+    <a href="#highlights" data-close>Highlights <span>Films</span></a>
+    <a href="#pipeline" data-close>Pipeline <span>Toolkit</span></a>
+    <a href="#compare" data-close>Compare <span>Films</span></a>
+    <a href="#contact" data-close>Contact <span>info@davixdigital.com</span></a>
   </aside>
 </div>
 
+<div class="lb" id="lb" role="dialog" aria-label="Film"><button class="x" id="lbx" aria-label="Close">×</button><video id="lbv" controls playsinline></video></div>
+
 <main id="top">
-  <section class="hero" aria-label="Intro">
-    <model-viewer id="heroModel" src="models/CarConcept.glb" alt="Studio render of a concept car"
-      camera-orbit="30deg 78deg auto" field-of-view="12deg" disable-zoom disable-pan interaction-prompt="none"
-      exposure="1.05" shadow-intensity="1" shadow-softness=".9" environment-image="neutral" loading="eager"></model-viewer>
-    <div class="copy">
-      <div class="wrap">
-        <div class="rv">
-          <p class="label">3D motion designer</p>
-          <h1>Davix Digital</h1>
-          <p class="sub">High-end product visualization and cinematic animation for automotive, horology and fragrance brands.</p>
-        </div>
-        <div class="ctas rv">
-          <a class="btn pri" href="#work">View work <span class="ar">→</span></a>
-          <a class="btn sec-btn" href="#contact">Contact</a>
-        </div>
-      </div>
+<section class="hero">
+  <header class="top"><div class="wrap">
+    <button class="menu-btn" id="openMenu" aria-label="Open menu"><i></i><span>Menu</span></button>
+    <a class="wordmark" href="#top">DAVIX DIGITAL</a>
+    <div class="right">
+      <a href="https://www.instagram.com/_davixdigital/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+      <a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
     </div>
-    <div class="meta"><div class="wrap"><span>David · Frankfurt based · Freelance · Available for work</span><span class="hint"><i></i>Scroll to turn</span></div></div>
-  </section>
+  </div></header>
+  <div class="stage">
+    <div class="bg"><video id="heroVid" src="c/hero.mp4" poster="c/hero.jpg" autoplay muted loop playsinline></video></div>
+    <div class="name-script script">Davix</div>
+    <model-viewer src="models/CarConcept.glb" alt="Concept car, side profile" camera-orbit="90deg 86deg 58%" field-of-view="14deg" disable-zoom disable-pan disable-tap interaction-prompt="none" shadow-intensity="1.2" shadow-softness=".6" exposure="1.05" environment-image="neutral" loading="eager"></model-viewer>
+    <button class="pp" data-toggle="heroVid" aria-label="Pause video"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg></button>
+  </div>
+  <div class="info">
+    <h1 class="h1">Davix Digital</h1>
+    <div class="chip">3D Designer</div>
+    <div class="price"><span>David · Frankfurt based</span><i></i><span>Available for work</span></div>
+  </div>
+  <div class="wrap btns">
+    <a class="btn b-dark" href="#work">Switch category</a>
+    <a class="btn b-grey" href="#highlights">Watch films</a>
+    <a class="btn b-grey" href="#compare">Compare films</a>
+    <a class="btn b-grey" href="#contact">Start a project</a>
+  </div>
+  <p class="small">Toolkit: Blender · Unreal Engine · Plasticity · DaVinci Resolve</p>
+</section>
 
-  <section class="sec" id="work">
-    <div class="wrap">
-      <div class="head rv">
-        <div><p class="label">5 categories · 25 projects</p><h2>Choose a category</h2><p>The whole pipeline in one hand: precise modelling and CAD, Blender look-dev, cinematic rendering and post-production.</p></div>
-        <div class="rnav"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
-      </div>
-      <div class="rail" id="rail"></div>
-    </div>
-  </section>
+<section class="figs"><div class="wrap grid">
+  <div class="rv">
+    <div class="fig"><div class="n">25<small>projects</small></div><div class="l">Films and CGI stills on davixdigital.com</div></div>
+    <div class="fig"><div class="n">11<small>films</small></div><div class="l">Automotive films and stills, from Mercedes-AMG to Bugatti</div></div>
+    <div class="fig"><div class="n">5<small>watches</small></div><div class="l">Horology projects: Arnold &amp; Son, Hublot, Urwerk</div></div>
+    <div class="fig"><div class="n">4<small>tools</small> / 1<small>pipeline</small></div><div class="l">From precise modelling and CAD to final grade, all in one hand</div></div>
+    <div class="btns"><a class="btn b-dark" href="#work">All projects</a><a class="btn b-grey" href="#pipeline">The pipeline</a></div>
+  </div>
+  <model-viewer src="models/CarConcept.glb" alt="Concept car, front view" camera-orbit="0deg 84deg 62%" field-of-view="18deg" disable-zoom disable-pan interaction-prompt="none" camera-controls shadow-intensity="1" environment-image="neutral" loading="lazy"></model-viewer>
+</div></section>
 
-  <section class="sec projects" id="projects">
-    <div class="wrap">
-      <div class="head rv"><div><p class="label" id="pcount">Selected work</p><h2>All projects</h2></div></div>
-      <div class="chips" id="chips" role="tablist"></div>
-      <div class="grid" id="grid"></div>
-    </div>
-  </section>
+<section class="wrap">
+  <div class="title-script script center rv">Davix</div>
+  <div class="story">
+    <div class="media r32 big rv"><video src="c/corvette.mp4" poster="c/corvette.jpg" muted loop playsinline data-auto></video></div>
+    <div class="txt rv"><h2 class="h1">Less is infinitely more.</h2><p>Hi, I'm David, a multidisciplinary 3D designer specializing in high-end product visualization, hard-surface design and cinematic animation for premium automotive, horology and fragrance brands.</p></div>
+    <div class="media r32 tall rv"><video src="c/assembly.mp4" poster="c/assembly.jpg" muted loop playsinline data-auto></video></div>
+    <div class="media r32 low rv"><video src="c/arnold.mp4" poster="c/arnold.jpg" muted loop playsinline data-auto></video></div>
+  </div>
+</section>
 
-  <section class="sec metrics" id="about">
-    <div class="wrap split">
-      <div class="rv">
-        <p class="label">At a glance</p>
-        <h2>Less is infinitely more</h2><p class="about">Hi, I'm David — a multidisciplinary 3D designer for premium products. Macro texture detail, dramatic studio light and seamless motion, rendered with absolute precision.</p>
-        <div class="kpis" id="kpis"></div>
-        <div class="links2">
-          <a class="tlink" href="#projects">All projects <span class="ar">→</span></a>
-          <a class="tlink" href="https://www.instagram.com/_davixdigital/" target="_blank" rel="noopener">Latest on Instagram <span class="ar">→</span></a>
-        </div>
-      </div>
-      <figure class="shot rv"><img src="work/arnold-son-watch-assembly-animation.webp" alt="Watch assembly animation still" loading="lazy"><figcaption>Arnold &amp; Son watch assembly animation</figcaption></figure>
+<section class="sec" id="highlights">
+  <div class="wrap"><h2 class="h2 center rv">Davix Highlights.</h2>
+    <div class="rail-head"><button class="arrow" data-rail="hlRail" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow" data-rail="hlRail" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+  <div class="rail" id="hlRail"></div>
+  <div class="dots" id="hlDots"></div>
+  <div class="wrap">
+    <div class="pkg rv">
+      <div class="media"><img src="work/bmw-m5.webp" alt="BMW M5 CGI still" loading="lazy"></div>
+      <div class="txt"><h2 class="h3">Commission a film.</h2><p>Launch film, campaign loop or a set of key visuals. David manages the entire creative pipeline, from precise digital modelling and CAD through Blender to final cinematic rendering and post-production.</p>
+        <div class="btns"><a class="btn b-dark" href="#contact">Get in touch</a><a class="btn b-light" href="https://www.behance.net/davixdigital" target="_blank" rel="noopener">Behance</a></div></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec specs">
-    <div class="wrap split">
-      <div class="rv">
-        <p class="label">Technical data</p>
-        <h2>Toolkit and pipeline</h2>
-        <div class="tabs" role="tablist" id="tabs"></div>
-        <div class="kvbox" id="kvbox"><dl class="kv" id="kv"></dl></div>
-      </div>
-      <figure class="shot rv"><img src="work/urwerk-geneve-3d-renders.webp" alt="Exploded watch movement render" loading="lazy"><figcaption>Urwerk Genève 3D renders</figcaption></figure>
+<section class="sec" id="work"><div class="wrap">
+  <h2 class="h2 center rv">Decisive for true craftsmanship:<br>every detail.</h2>
+  <div class="explore">
+    <div>
+      <div class="media r32 viewer" id="viewer"><div class="tag script">Davix</div><img id="vImg" src="work/mercedes-benz.webp" alt=""><div class="vt" id="vTitle"></div>
+        <div class="nav2"><button id="vPrev" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="vNext" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+      <div class="thumbs" id="thumbs"></div>
     </div>
-  </section>
+    <div class="side">
+      <div class="box"><h4>Category <span id="catCount"></span></h4><div class="sw-row" id="cats"></div></div>
+      <div class="box"><h4>Discipline</h4><div class="sw-row" id="tagsBox"></div></div>
+      <div class="box"><h4>Open</h4><a class="btn b-dark" id="vOpen" href="#" target="_blank" rel="noopener" style="width:100%">View project</a></div>
+    </div>
+  </div>
+  <div class="explore-foot"><p>Every project opens on davixdigital.com with the full set of renders and films.</p><a class="btn b-dark" href="https://davixdigital.com/work" target="_blank" rel="noopener">Continue to all work</a></div>
+</div></section>
 
-  <section class="sec contact" id="contact">
-    <div class="wrap">
-      <div class="rv"><p class="label">Contact</p><h2>Let's create something</h2><p>Open to commercial collaborations and creative partnerships. Let's bring your ideas to life.</p></div>
-      <div class="cbox rv">
-        <a class="mail" href="mailto:info@davixdigital.com">info@davixdigital.com</a>
-        <div style="display:flex;gap:12px;flex-wrap:wrap">
-          <a class="btn pri" href="https://www.instagram.com/_davixdigital/" target="_blank" rel="noopener">Instagram <span class="ar">→</span></a>
-          <a class="btn sec-btn" href="https://www.behance.net/davixdigital" target="_blank" rel="noopener">Behance</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="wrap"><div class="media r32 film rv"><video id="filmVid" src="c/alfa.mp4" poster="c/alfa.jpg" muted loop playsinline data-auto></video><button class="pp" data-toggle="filmVid" aria-label="Pause video"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg></button></div></div>
+
+<section class="dark" id="pipeline">
+  <div class="media lead"><video src="c/maybach.mp4" poster="c/maybach.jpg" muted loop playsinline data-auto></video></div>
+  <div class="intro rv"><h2 class="h2">Full pipeline. Full precision.</h2><p>Macro-level texture detail, dramatic studio lighting and seamless motion design bring luxury products to life with absolute precision.</p></div>
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="ptabs"></div>
+    <div class="drail" id="dRail"></div>
+    <div class="dots" id="dDots"></div>
+    <p class="small">Toolkit as listed on davixdigital.com/k.</p>
+  </div>
+</section>
+
+<section class="sec"><div class="wrap split">
+  <div class="media r32 rv"><img src="work/urwerk-geneve-3d-renders.webp" alt="Urwerk watch movement render" loading="lazy"></div>
+  <div class="rv"><h2 class="h3">Hard-surface precision.</h2><p>Precise digital modelling and advanced CAD in Plasticity, then look-dev and lighting in Blender. Every screw, bevel and brushed surface is built to survive a macro close-up.</p><p>David approaches every project with a dedication to craftsmanship, structural harmony and the philosophy that less is infinitely more.</p></div>
+</div></section>
+
+<section class="wrap"><div class="hold rv" id="hold">
+  <h2 class="h2">From 0 to final render.</h2><p>Hold the button to play the F1 Blender motion design.</p>
+  <div class="scr"><video id="holdVid" src="c/f1.mp4" poster="c/f1.jpg" muted loop playsinline preload="auto"></video><div class="gauge"><div><b id="gN">0</b><span>% rendered</span></div></div></div>
+  <button class="press" id="press">Hold to play</button>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2 class="h2 center rv">Built for premium brands.</h2>
+  <p class="lead-p rv">Automotive, horology, fragrance and fashion: four worlds, one clean and minimalist way of working.</p>
+  <div class="quad" id="quad"></div>
+  <div class="media r32 wide rv"><video src="g/scorpio-perfume-commercial.mp4" poster="g/scorpio-perfume-commercial.jpg" muted loop playsinline data-auto></video>
+    <div class="cap"><h3 class="h3">Davix on Instagram.</h3><p>New renders, breakdowns and viewport-to-final comparisons, posted from Frankfurt.</p><div><a class="btn b-glass" href="https://www.instagram.com/_davixdigital/" target="_blank" rel="noopener">Discover @_davixdigital</a></div></div></div>
+</div></section>
+
+<section class="sec" id="compare"><div class="wrap center">
+  <h2 class="h2 rv">Which Davix film is right for you?</h2>
+  <div class="small" style="margin-top:20px">Compare by</div>
+  <div class="seg" id="seg"><button aria-pressed="true" data-k="films">Films</button><button aria-pressed="false" data-k="stills">CGI stills</button></div>
+</div>
+  <div class="wrap"><div class="rail-head"><button class="arrow" data-rail="cRail" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow" data-rail="cRail" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <div class="rail" id="cRail"></div>
+  <div class="cmp-foot"><p>Interested in the complete portfolio?</p><a class="btn b-grey" href="https://www.behance.net/davixdigital" target="_blank" rel="noopener">→ See Behance</a></div>
+</section>
+
+<section class="sec" id="contact"><div class="wrap">
+  <h2 class="h2 center rv">Working with Davix Digital.</h2>
+  <p class="lead-p rv">Open to new commercial collaborations and creative partnerships.</p>
+  <div class="acc">
+    <details><summary>How to start a project</summary><div class="body">Send a short brief with the product, the format and the timeline to info@davixdigital.com, or message @_davixdigital on Instagram.</div></details>
+    <details><summary>Toolkit</summary><div class="body">Blender, Unreal Engine, Plasticity and DaVinci Resolve.</div></details>
+    <details><summary>Industries</summary><div class="body">Premium automotive, horology and fragrance, plus spirits, tech, fashion and jewelry.</div></details>
+  </div>
+  <div class="duo">
+    <div class="media r32 qc rv"><video src="g/f1-blender-motion-design.mp4" poster="g/f1-blender-motion-design.jpg" muted loop playsinline data-auto></video><div class="cap"><div class="h4">Creative partnerships.</div><a class="btn b-glass" href="https://www.tiktok.com/@davixdigital" target="_blank" rel="noopener">TikTok</a></div></div>
+    <div class="media r32 qc rv"><video src="g/stardust-sedition.mp4" poster="g/stardust-sedition.jpg" muted loop playsinline data-auto></video><div class="cap"><div class="h4">Contact.</div><p style="margin:0 0 16px">info@davixdigital.com</p><a class="btn b-glass" href="mailto:info@davixdigital.com">Write an email</a></div></div>
+  </div>
+</div></section>
 </main>
 
 <footer>
   <div class="wrap">
+    <a class="totop" href="#top"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>Back to top</a>
+    <div class="region">Based in <b>Frankfurt, Germany</b> · working worldwide</div>
     <div class="fcols">
-      <div><p class="brand">Davix Digital</p><p class="label" style="max-width:32ch">3D designer for automotive, horology and fragrance. Frankfurt based.</p></div>
-      <div><h4>Work</h4><ul id="fcat"></ul></div>
-      <div><h4>Studio</h4><ul><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a href="#contact">Availability</a></li></ul></div>
-      <div><h4>Social</h4><ul><li><a href="https://www.instagram.com/_davixdigital/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/davixdigital" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.tiktok.com/@davixdigital" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@davixdigital" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+      <div><h5>Work</h5><ul><li><a href="#work">Automotive</a></li><li><a href="#work">Horology</a></li><li><a href="#work">Fragrance &amp; spirits</a></li><li><a href="#work">Tech</a></li><li><a href="#work">Art &amp; fashion</a></li></ul></div>
+      <div><h5>Studio</h5><ul><li><a href="#pipeline">Pipeline</a></li><li><a href="#compare">Compare films</a></li><li><a href="https://davixdigital.com/k" target="_blank" rel="noopener">About David</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:info@davixdigital.com">info@davixdigital.com</a></li><li><a href="https://davixdigital.com/contact" target="_blank" rel="noopener">Contact form</a></li></ul></div>
+      <div><h5>Social</h5><ul><li><a href="https://www.instagram.com/_davixdigital/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/davixdigital" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.tiktok.com/@davixdigital" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@davixdigital" target="_blank" rel="noopener">YouTube</a></li></ul></div>
     </div>
-    <div class="fbot"><span>© 2026 Davix Digital</span><span>Hero 3D model: placeholder (Khronos glTF Sample Assets, CC-BY 4.0)</span></div>
+    <div class="legal"><span>© 2026 Davix Digital. All renders and films by David.</span><span>Hero 3D model: placeholder (Khronos glTF Sample Assets, CC-BY 4.0)</span></div>
   </div>
 </footer>
 
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
 <script>
 {
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SITE = 'https://davixdigital.com/';
 const P = (slug, title, tags, cat) => ({slug, title, tags, cat});
 const PROJECTS = [
   P('mercedes-benz','Mercedes-Benz','3D Modeling · 3D Motion · CGI','cars'),
@@ -304,109 +480,162 @@ const PROJECTS = [
   P('fashion-brand-runway','Fashion brand runway','Fashion · Advertising · 3D Motion','art'),
   P('jewelry-rings-renders','Jewelry rings renders','3D Art · Fashion · CGI','art'),
   P('benromach-whisky-cgi-renders','Benromach whisky CGI renders','Advertising · Product Design · 3D Art','fragrance'),
-  P('jack-daniels-whiskey-render',"Jack Daniel's whiskey render",'3D Art · 3D Modeling · CGI','fragrance')
+  P("jack-daniels-whiskey-render","Jack Daniel's whiskey render",'3D Art · 3D Modeling · CGI','fragrance')
 ];
-const count = c => PROJECTS.filter(p => p.cat === c).length;
-const CONFIG = {
-  categories: [
-    {id:'cars', name:'Automotive', sub:'CGI films · Studio stills', cover:'bmw-m5', figs:[['Projects', count('cars')],['Focus','Hard surface · Motion'],['Tools','Blender · Unreal']]},
-    {id:'watches', name:'Horology', sub:'Movements · Exploded views', cover:'watch-cgi-renders', figs:[['Projects', count('watches')],['Focus','Macro detail'],['Tools','Plasticity · Blender']]},
-    {id:'fragrance', name:'Fragrance & spirits', sub:'Glass · Liquid · Light', cover:'nebula-mist-cgi', figs:[['Projects', count('fragrance')],['Focus','Look-dev · Lighting'],['Tools','Blender']]},
-    {id:'tech', name:'Tech', sub:'Product commercials', cover:'asus-proart-commercial-blender-animation', figs:[['Projects', count('tech')],['Focus','Product reveal'],['Tools','Blender · Resolve']]},
-    {id:'art', name:'Art & fashion', sub:'Art direction · Jewelry', cover:'particles-messi', figs:[['Projects', count('art')],['Focus','Art direction'],['Tools','Blender']]}
+const CATS = [['all','All'],['cars','Automotive'],['watches','Horology'],['fragrance','Fragrance & spirits'],['tech','Tech'],['art','Art & fashion']];
+
+// highlights: David's films, autoplaying
+const HL = [
+  ['amg','amg-gt','Mercedes-AMG GT.','A full CGI animation: studio reveal, interior and light sweeps.','mercedes-benz-amg-gt-cgi-animation'],
+  ['nebula','nebula','Nebula Mist.','Glass, liquid and light for a fragrance bottle.','nebula-mist-cgi'],
+  ['watch','watch','Watch CGI.','Macro texture detail on a luxury chronograph.','watch-cgi-renders'],
+  ['stardust','stardust','Stardust Sedition.','A fragrance film in petals, pearls and red silk.','stardust-sedition'],
+  ['mercedes','mercedes','Mercedes-Benz.','3D modelling, motion and CGI.','mercedes-benz'],
+  ['f1b','f1-2','F1 Blender motion design.','Art direction and motion graphics in Blender.','f1-blender-motion-design']
+];
+$('#hlRail').innerHTML = HL.map(h => `<article class="media r32 hl"><video src="c/${h[0]}.mp4" poster="c/${h[0]}.jpg" muted loop playsinline data-auto></video><div class="cap"><h3 class="h3">${esc(h[2])}</h3><p>${esc(h[3])}</p><div style="margin-top:18px" class="btns"><button class="btn b-glass" data-film="${h[1]}">Play full film</button><a class="btn b-glass" href="${SITE}${h[4]}" target="_blank" rel="noopener">View project</a></div></div></article>`).join('');
+
+// pipeline tabs + dark cards
+const PIPE = {
+  'Modelling and CAD': [
+    {num:'Plasticity', lab:'Precise CAD modelling', p:'Hard-surface products built to engineering accuracy before they reach the render.'},
+    {img:'work/arnold-son-watch-assembly-animation.webp', h:'Arnold & Son watch assembly.', p:'Movement parts modelled piece by piece for macro close-ups.'},
+    {num:'Blender', lab:'Modelling, look-dev, lighting', p:'Materials, studio lighting and scene layout in one Blender workflow.'}
   ],
-  kpis: [[PROJECTS.length,'','projects'],[count('cars'),'','automotive films and stills'],[count('watches'),'','watch projects'],[4,'','core tools']],
-  specs: {
-    Software: [['3D and look-dev','Blender'],['Real-time','Unreal Engine'],['CAD modelling','Plasticity'],['Edit and grade','DaVinci Resolve']],
-    Specialties: [['Visualization','High-end products'],['Modelling','Hard-surface design'],['Motion','Cinematic animation'],['Detail','Macro textures, studio light']],
-    Industries: [['Automotive','Cars, F1'],['Horology','Luxury watches'],['Fragrance','Perfume, spirits'],['Also','Tech, fashion, jewelry']],
-    Pipeline: [['1','Digital modelling and CAD'],['2','Blender look-dev and lighting'],['3','Animation and cinematic render'],['4','Post-production and grading']]
-  }
+  'Light and render': [
+    {num:'Macro', lab:'Texture detail', p:'Brushed metal, glass and leather rendered at macro scale.'},
+    {img:'work/jewelry-rings-renders.webp', h:'Jewelry rings renders.', p:'Dramatic studio light on stones and polished gold.'},
+    {num:'Unreal Engine', lab:'Real-time scenes', p:'Environments and cinematic shots in real time.'}
+  ],
+  'Motion and post': [
+    {num:'Motion', lab:'Seamless animation', p:'Camera moves, assembly sequences and light sweeps.'},
+    {img:'work/f1-blender-motion-design.webp', h:'F1 Blender motion design.', p:'Art direction and motion graphics in Blender.'},
+    {num:'DaVinci Resolve', lab:'Edit and grade', p:'Final cinematic rendering and post-production.'}
+  ]
 };
-const SITE = 'https://davixdigital.com/';
-
-const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-// cards
-$('#rail').innerHTML = CONFIG.categories.map(c => `
-  <article class="card rv">
-    <div class="imw"><img class="cover" src="work/${esc(c.cover)}.webp" alt="${esc(c.name)} work" loading="lazy"></div>
-    <div class="body">
-      <h3>${esc(c.name)}</h3><p>${esc(c.sub)}</p>
-      <div class="figs">${c.figs.map(f => `<div class="fig"><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join('')}</div>
-      <div class="acts"><a class="btn pri" href="#projects" data-filter="${esc(c.id)}">See projects</a><a class="tlink" href="${SITE}${esc(c.cover)}" target="_blank" rel="noopener">Featured project <span class="ar">→</span></a></div>
-    </div>
-  </article>`).join('');
-
-// project grid with filters
-const chips = $('#chips'), grid = $('#grid');
-const filters = [{id:'all', name:'All'}, ...CONFIG.categories];
-chips.innerHTML = filters.map(f => `<button role="tab" data-f="${esc(f.id)}" aria-selected="${f.id === 'all'}">${esc(f.name)}</button>`).join('');
-grid.innerHTML = PROJECTS.map(p => `<a class="tile rv" data-cat="${esc(p.cat)}" href="${SITE}${esc(p.slug)}" target="_blank" rel="noopener"><div class="im"><img src="work/${esc(p.slug)}.webp" alt="${esc(p.title)}" loading="lazy"></div><h3>${esc(p.title)}</h3><p>${esc(p.tags)}</p></a>`).join('');
-const setFilter = id => {
-  chips.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.f === id)));
-  let n = 0; grid.querySelectorAll('.tile').forEach(t => { const on = id === 'all' || t.dataset.cat === id; t.classList.toggle('hide', !on); if (on) { n++; t.classList.add('in'); } });
-  $('#pcount').textContent = `${n} projects`;
+const pt = $('#ptabs'), dr = $('#dRail');
+const names = Object.keys(PIPE);
+pt.innerHTML = names.map((n,i) => `<button role="tab" aria-selected="${i===0}">${esc(n)}</button>`).join('');
+const renderPipe = i => {
+  pt.querySelectorAll('button').forEach((b,j) => b.setAttribute('aria-selected', String(i===j)));
+  dr.innerHTML = PIPE[names[i]].map(c => c.img
+    ? `<article class="dcard img"><div class="media"><img src="${c.img}" alt="${esc(c.h)}" loading="lazy"></div><div class="pad"><div class="h3">${esc(c.h)}</div><p style="margin-top:12px">${esc(c.p)}</p></div></article>`
+    : `<article class="dcard"><div class="pad"><div class="num">${esc(c.num)}</div><div class="lab">${esc(c.lab)}</div><p>${esc(c.p)}</p></div></article>`).join('');
+  dr.scrollLeft = 0; dots(dr, $('#dDots'));
 };
-chips.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setFilter(b.dataset.f); });
-document.addEventListener('click', e => { const a = e.target.closest('[data-filter]'); if (a) setFilter(a.dataset.filter); });
-setFilter('all');
-const rail = $('#rail');
-$('#prev').addEventListener('click', () => rail.scrollBy({left: -rail.clientWidth * .8, behavior: 'smooth'}));
-$('#next').addEventListener('click', () => rail.scrollBy({left: rail.clientWidth * .8, behavior: 'smooth'}));
+pt.addEventListener('click', e => { const b = e.target.closest('button'); if (b) renderPipe([...pt.children].indexOf(b)); });
 
-// menu + footer lists
-$('#menuList').innerHTML = CONFIG.categories.map(c => `<a href="#projects" data-filter="${esc(c.id)}" data-close>${esc(c.name)} <small>${esc(c.sub)}</small></a>`).join('');
-$('#fcat').innerHTML = CONFIG.categories.map(c => `<li><a href="#projects">${esc(c.name)}</a></li>`).join('');
+// quad cards
+const QUAD = [['Automotive.','work/nissan-ariya.webp','cars'],['Horology.','work/watch-cgi-renders.webp','watches'],['Fragrance.','work/nebula-mist-cgi.webp','fragrance'],['Fashion.','work/jewelry-rings-renders.webp','art']];
+$('#quad').innerHTML = QUAD.map(q => `<div class="media r32 qc rv"><img src="${q[1]}" alt="" loading="lazy"><div class="cap"><div class="h4">${esc(q[0])}</div><a class="btn b-glass" href="#work" data-cat="${q[2]}">Learn more</a></div></div>`).join('');
+
+// compare cards
+const CMP = {
+  films: [
+    ['amg-gt','Mercedes-AMG GT','CGI animation','mercedes-benz-amg-gt-cgi-animation',['Film','3D Art','3D Motion','CGI'],[['Automotive','Category'],['40 s','Film length'],['16:9','Format']]],
+    ['corvette','Chevrolet Corvette Stingray','CGI animation','chevrolet-corvette-stringray-animation',['Film','3D Art','3D Motion','CGI'],[['Automotive','Category'],['36 s','Film length'],['16:9','Format']]],
+    ['hublot','Hublot MP-11','CGI renders and film','hublot-mp-11-cgi-renders',['Film','Product Design','3D Art','CGI'],[['Horology','Category'],['35 s','Film length'],['16:9','Format']]],
+    ['arnold-assembly','Arnold & Son','Watch assembly animation','arnold-son-watch-assembly-animation',['Film','3D Modeling','3D Motion','CGI'],[['Horology','Category'],['46 s','Film length'],['9:16','Format']]],
+    ['alfa','Alfa Romeo Giulia Quadrifoglio','CGI animation','alfa-romeo-giulia-quadrifogli-cgi-animation',['Film','3D Art','3D Motion','CGI'],[['Automotive','Category'],['23 s','Film length'],['16:9','Format']]],
+    ['stardust','Stardust Sedition','Fragrance film','stardust-sedition',['Film','3D Art','3D Motion','CGI'],[['Fragrance','Category'],['14 s','Film length'],['4:5','Format']]]
+  ],
+  stills: [
+    ['bmw-m5','BMW M5','CGI stills','bmw-m5',['Stills','3D Art','3D Modeling','CGI'],[['Automotive','Category'],['Street scene','Setting'],['Still','Format']]],
+    ['bentley-batur','Bentley Batur','Branding renders','bentley-batur',['Stills','Branding','3D Art','3D Modeling'],[['Automotive','Category'],['Studio','Setting'],['Still','Format']]],
+    ['urwerk-geneve-3d-renders','Urwerk Genève','3D renders','urwerk-geneve-3d-renders',['Stills','3D Modeling','CGI','VFX'],[['Horology','Category'],['Exploded view','Setting'],['Still','Format']]],
+    ['benromach-whisky-cgi-renders','Benromach whisky','CGI renders','benromach-whisky-cgi-renders',['Stills','Advertising','Product Design','3D Art'],[['Spirits','Category'],['Studio','Setting'],['Still','Format']]],
+    ['jewelry-rings-renders','Jewelry rings','Renders','jewelry-rings-renders',['Stills','3D Art','Fashion','CGI'],[['Jewelry','Category'],['Cave set','Setting'],['Still','Format']]],
+    ['jack-daniels-whiskey-render',"Jack Daniel's whiskey",'Render','jack-daniels-whiskey-render',['Stills','3D Art','3D Modeling','CGI'],[['Spirits','Category'],['Macro','Setting'],['Still','Format']]]
+  ]
+};
+const renderCmp = k => {
+  $('#cRail').innerHTML = CMP[k].map(c => {
+    const media = k === 'films' ? `<video src="g/${c[3]}.mp4" poster="g/${c[3]}.jpg" muted loop playsinline data-auto></video>` : `<img src="work/${c[0]}.webp" alt="${esc(c[1])}" loading="lazy">`;
+    return `<article class="cmp"><div class="media">${media}</div><div class="in"><div class="h4">${esc(c[1])}</div><div class="sub2">${esc(c[2])}</div><div class="tags">${c[4].map(t => `<span>${esc(t)}</span>`).join('')}</div>${c[5].map(v => `<div class="kv"><b>${esc(v[0])}</b><span>${esc(v[1])}</span></div>`).join('')}<div class="mt">${k === 'films' ? `<button class="btn b-dark" data-film="${c[0]}">Play film</button>` : ''}<a class="btn ${k === 'films' ? 'b-grey' : 'b-dark'}" href="${SITE}${c[3]}" target="_blank" rel="noopener">View project</a></div></div></article>`;
+  }).join('');
+  $('#cRail').scrollLeft = 0; observeVideos();
+};
+$('#seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $$('#seg button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); renderCmp(b.dataset.k); });
+
+// explorer
+let cat = 'all', idx = 0;
+const list = () => PROJECTS.filter(p => cat === 'all' || p.cat === cat);
+$('#cats').innerHTML = CATS.map(c => `<button data-c="${c[0]}" aria-pressed="${c[0]==='all'}">${esc(c[1])}</button>`).join('');
+const show = i => {
+  const L = list(); idx = (i + L.length) % L.length; const p = L[idx];
+  $('#vImg').src = `work/${p.slug}.webp`; $('#vImg').alt = p.title; $('#vTitle').textContent = p.title;
+  $('#vOpen').href = SITE + p.slug; $('#tagsBox').innerHTML = p.tags.split(' · ').map(t => `<button tabindex="-1">${esc(t)}</button>`).join('');
+  $$('#thumbs button').forEach((b,j) => b.setAttribute('aria-current', String(j === idx)));
+  const cur = $$('#thumbs button')[idx], tb = $('#thumbs'); if (cur) tb.scrollTo({left: cur.offsetLeft - tb.clientWidth / 2 + cur.clientWidth / 2, behavior:'smooth'});
+};
+const setCat = c => {
+  cat = c; $$('#cats button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.c === c)));
+  const L = list(); $('#catCount').textContent = `${L.length} projects`;
+  $('#thumbs').innerHTML = L.map((p,j) => `<button data-i="${j}" aria-label="${esc(p.title)}"><img src="work/${p.slug}.webp" alt="" loading="lazy"></button>`).join('');
+  show(0);
+};
+$('#cats').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setCat(b.dataset.c); });
+$('#thumbs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i); });
+$('#vPrev').addEventListener('click', () => show(idx - 1));
+$('#vNext').addEventListener('click', () => show(idx + 1));
+document.addEventListener('click', e => { const a = e.target.closest('[data-cat]'); if (a) setCat(a.dataset.cat); });
+
+// rails: arrows + dots
+function dots(rail, box) {
+  const n = rail.children.length; box.innerHTML = Array.from({length:n}, (_,i) => `<i class="${i===0?'on':''}"></i>`).join('');
+  const upd = () => { const w = rail.children[0] ? rail.children[0].getBoundingClientRect().width + 24 : 1; const k = Math.min(n-1, Math.round(rail.scrollLeft / w)); [...box.children].forEach((d,i) => d.classList.toggle('on', i === k)); };
+  rail.onscroll = upd;
+}
+$$('[data-rail]').forEach(b => b.addEventListener('click', () => { const r = document.getElementById(b.dataset.rail); const w = r.children[0].getBoundingClientRect().width + 24; r.scrollBy({left: w * +b.dataset.dir, behavior:'smooth'}); }));
+document.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const r = document.activeElement && document.activeElement.closest('.rail,.drail'); if (r) r.scrollBy({left:(e.key === 'ArrowRight' ? 1 : -1) * r.clientWidth * .8, behavior:'smooth'}); } });
+
+// videos: play only while visible
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vidObs = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !v.dataset.paused && !reduce) { v.play().catch(() => {}); } else v.pause(); }), {threshold: .25});
+function observeVideos() { $$('video[data-auto]').forEach(v => { if (!v.dataset.obs) { v.dataset.obs = 1; v.preload = 'metadata'; vidObs.observe(v); } }); }
+observeVideos();
+if (reduce) $('#heroVid').pause();
+const PLAY = '<svg viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg>', PAUSE = '<svg viewBox="0 0 16 16"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>';
+$$('[data-toggle]').forEach(b => b.addEventListener('click', () => { const v = document.getElementById(b.dataset.toggle); if (v.paused) { delete v.dataset.paused; v.play().catch(()=>{}); b.innerHTML = PAUSE; b.setAttribute('aria-label','Pause video'); } else { v.dataset.paused = 1; v.pause(); b.innerHTML = PLAY; b.setAttribute('aria-label','Play video'); } }));
+
+// lightbox with sound
+const lb = $('#lb'), lbv = $('#lbv');
+document.addEventListener('click', e => { const b = e.target.closest('[data-film]'); if (!b) return; lbv.src = `v/${b.dataset.film}.mp4`; lb.classList.add('on'); lbv.muted = false; lbv.play().catch(() => {}); });
+const closeLb = () => { lb.classList.remove('on'); lbv.pause(); lbv.removeAttribute('src'); lbv.load(); };
+$('#lbx').addEventListener('click', closeLb); lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+
+// hold to play
+const hold = $('#hold'), hv = $('#holdVid'), gN = $('#gN'); let raf;
+const tickG = () => { if (hv.duration) gN.textContent = Math.round(hv.currentTime / hv.duration * 100); raf = requestAnimationFrame(tickG); };
+const start = e => { e.preventDefault(); hold.classList.add('playing'); hv.play().catch(()=>{}); $('#press').textContent = 'Release to stop'; cancelAnimationFrame(raf); tickG(); };
+const stop = () => { hold.classList.remove('playing'); hv.pause(); $('#press').textContent = 'Hold to play'; };
+const pr = $('#press');
+pr.addEventListener('pointerdown', start); ['pointerup','pointerleave','pointercancel'].forEach(t => pr.addEventListener(t, stop));
+pr.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) start(e); });
+pr.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') stop(); });
+
+// menu
 const drawer = $('#drawer');
-const setMenu = open => { drawer.classList.toggle('open', open); drawer.setAttribute('aria-hidden', String(!open)); };
+const setMenu = o => { drawer.classList.toggle('open', o); drawer.setAttribute('aria-hidden', String(!o)); };
 $('#openMenu').addEventListener('click', () => setMenu(true));
 drawer.addEventListener('click', e => { if (e.target.closest('[data-close]')) setMenu(false); });
-addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape') { setMenu(false); closeLb(); } });
 
-// kpis with count-up
-$('#kpis').innerHTML = CONFIG.kpis.map(k => `<div class="kpi"><b class="num" data-to="${k[0]}">0<sup>${esc(k[1])}</sup></b><span>${esc(k[2])}</span></div>`).join('');
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const countUp = el => {
-  const to = +el.dataset.to, sup = el.querySelector('sup').outerHTML, t0 = performance.now(), dur = reduce ? 0 : 1200;
-  const step = t => { const p = dur ? Math.min(1, (t - t0) / dur) : 1; el.innerHTML = Math.round(to * (1 - Math.pow(1 - p, 3))) + sup; if (p < 1) requestAnimationFrame(step); };
-  requestAnimationFrame(step);
-};
-const kpiObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.querySelectorAll('[data-to]').forEach(countUp); kpiObs.unobserve(e.target); } }), {threshold: .4});
-kpiObs.observe($('#kpis'));
+// sticky sub nav after hero
+const sub = $('#sub'), hero = $('.hero');
+const onS = () => sub.classList.toggle('on', scrollY > hero.offsetHeight - 60);
+addEventListener('scroll', onS, {passive:true}); onS();
 
-// spec tabs
-const names = Object.keys(CONFIG.specs);
-const tabs = $('#tabs'), kv = $('#kv'), box = $('#kvbox');
-tabs.innerHTML = names.map((n, i) => `<button role="tab" id="tab-${i}" aria-selected="${i === 0}">${esc(n)}</button>`).join('');
-const renderSpec = (i, animate) => {
-  tabs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-selected', String(i === j)));
-  const draw = () => { kv.innerHTML = CONFIG.specs[names[i]].map(r => `<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join(''); };
-  if (!animate || reduce) { draw(); box.style.height = 'auto'; return; }
-  box.style.height = box.offsetHeight + 'px'; kv.style.opacity = 0;
-  setTimeout(() => { draw(); box.style.height = kv.offsetHeight + 'px'; kv.style.opacity = 1; setTimeout(() => box.style.height = 'auto', 260); }, 160);
-};
-tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) renderSpec([...tabs.children].indexOf(b), true); });
-renderSpec(0, false);
+// reveal
+const rvObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rvObs.unobserve(e.target); } }), {threshold:.1});
+const watchRv = () => $$('.rv:not(.in)').forEach(el => rvObs.observe(el));
 
-// reveal on scroll
-const rvObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rvObs.unobserve(e.target); } }), {threshold: .12});
-document.querySelectorAll('.rv').forEach(el => rvObs.observe(el));
-
-// nav + hero orbit tied to scroll, with slow idle drift
-const nav = $('#nav'), hero = $('.hero'), heroModel = $('#heroModel');
-let drift = 0, last = performance.now();
-const tick = t => {
-  const dt = t - last; last = t;
-  if (!reduce) drift += dt * 0.004;
-  const p = Math.min(1, Math.max(0, scrollY / hero.offsetHeight));
-  if (p < 1) heroModel.cameraOrbit = `${30 + p * 180 + drift % 360}deg ${78 - p * 8}deg auto`;
-  requestAnimationFrame(tick);
-};
-requestAnimationFrame(tick);
-const onScroll = () => nav.classList.toggle('solid', scrollY > 40);
-addEventListener('scroll', onScroll, {passive: true}); onScroll();
+renderPipe(0); renderCmp('films'); setCat('all');
+const heroMv = document.querySelector('.hero model-viewer'), figMv = document.querySelector('.figs model-viewer');
+const fitMv = () => { const m = innerWidth < 700; heroMv.setAttribute('camera-orbit', m ? '90deg 86deg 92%' : '90deg 86deg 58%'); figMv.setAttribute('camera-orbit', m ? '0deg 84deg 90%' : '0deg 84deg 62%'); };
+fitMv(); addEventListener('resize', fitMv);
+dots($('#hlRail'), $('#hlDots'));
+observeVideos(); watchRv();
 }
 </script>
 </body>
