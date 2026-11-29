@@ -1,0 +1,2048 @@
+[
+ {
+  "slug": "mercedes-benz",
+  "title": "Mercedes-Benz",
+  "tags": "3D Modeling \u00b7 3D Motion \u00b7 CGI",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/mercedes-benz__00.webp",
+    "w": 1920,
+    "h": 1608
+   },
+   {
+    "t": "vimeo",
+    "id": "1247190794"
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-benz__01.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "video",
+    "src": "v/MnuTPHJTnpo.mp4",
+    "poster": "v/MnuTPHJTnpo.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 1.6,
+    "audio": false
+   },
+   {
+    "t": "video",
+    "src": "v/-2kqAXcSZkt.mp4",
+    "poster": "v/-2kqAXcSZkt.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 1.7,
+    "audio": false
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-benz__02.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-benz__03.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-benz__04.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-benz__05.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-benz__06.webp",
+    "w": 1009,
+    "h": 945
+   },
+   {
+    "t": "text",
+    "v": "Some BTS of the project"
+   },
+   {
+    "t": "video",
+    "src": "v/HrtzjCrY7SH.mp4",
+    "poster": "v/HrtzjCrY7SH.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 2.3,
+    "audio": false
+   },
+   {
+    "t": "video",
+    "src": "v/2fTIEkmV_ps.mp4",
+    "poster": "v/2fTIEkmV_ps.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 1.9,
+    "audio": false
+   },
+   {
+    "t": "text",
+    "v": "MOODBOARD"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-m5",
+  "title": "BMW M5",
+  "tags": "3D Art \u00b7 3D Modeling \u00b7 CGI",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/bmw-m5__00.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/bmw-m5__01.webp",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/bmw-m5__02.webp",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/bmw-m5__03.webp",
+    "w": 1080,
+    "h": 1080
+   }
+  ]
+ },
+ {
+  "slug": "nissan-ariya-1",
+  "title": "Nissan Ariya",
+  "tags": "3D Modeling \u00b7 Automotive Design \u00b7 Cinematography",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__00.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__01.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__02.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__03.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__04.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__05.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__06.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__07.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__08.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__09.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya-1__10.webp",
+    "w": 1920,
+    "h": 1920
+   }
+  ]
+ },
+ {
+  "slug": "nissan-ariya",
+  "title": "Nissan Ariya stills",
+  "tags": "3D Modeling \u00b7 Automotive Design \u00b7 CGI",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/nissan-ariya__00.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya__01.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya__02.webp",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/nissan-ariya__03.webp",
+    "w": 1080,
+    "h": 1080
+   }
+  ]
+ },
+ {
+  "slug": "bentley-batur",
+  "title": "Bentley Batur",
+  "tags": "Branding \u00b7 3D Art \u00b7 3D Modeling",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/bentley-batur__00.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/bentley-batur__01.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/bentley-batur__02.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/bentley-batur__03.webp",
+    "w": 1920,
+    "h": 1920
+   },
+   {
+    "t": "img",
+    "src": "p/bentley-batur__04.webp",
+    "w": 1920,
+    "h": 1920
+   }
+  ]
+ },
+ {
+  "slug": "arnold-son-renders",
+  "title": "Arnold & Son renders",
+  "tags": "3D Art \u00b7 3D Modeling \u00b7 CGI",
+  "cat": "watches",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__00.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__01.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__02.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__03.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__04.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__05.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__06.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__07.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-renders__08.webp",
+    "w": 1920,
+    "h": 2400
+   }
+  ]
+ },
+ {
+  "slug": "particles-messi",
+  "title": "Particles | Messi",
+  "tags": "3D Art \u00b7 3D Motion \u00b7 Art Direction",
+  "cat": "3d",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/particles-messi__00.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "text",
+    "v": "A fun particle simulation experiment I worked on using the Insydium Nexus addon for Blender"
+   },
+   {
+    "t": "vimeo",
+    "id": "1210138027"
+   },
+   {
+    "t": "img",
+    "src": "p/particles-messi__01.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/particles-messi__02.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/particles-messi__03.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/particles-messi__04.mp4",
+    "poster": "p/particles-messi__04.jpg",
+    "w": 800,
+    "h": 1422
+   },
+   {
+    "t": "img",
+    "src": "p/particles-messi__05.webp",
+    "w": 1913,
+    "h": 1075
+   },
+   {
+    "t": "img",
+    "src": "p/particles-messi__06.webp",
+    "w": 1911,
+    "h": 1078
+   },
+   {
+    "t": "text",
+    "v": "Some behind the scenes of the coloring process"
+   },
+   {
+    "t": "img",
+    "src": "p/particles-messi__07.webp",
+    "w": 1919,
+    "h": 1074
+   },
+   {
+    "t": "text",
+    "v": "For this project, Davinci really helped when compositing and color grading. On the left is the raw render from Blender rendered in EXR, and on the right is the final color grading done in Resolve. The passes I used most are Mist, Volume Direct and CryptoMattes."
+   },
+   {
+    "t": "text",
+    "v": "How it looks in Blender"
+   },
+   {
+    "t": "video",
+    "src": "v/CMmW2gKQ3T7.mp4",
+    "poster": "v/CMmW2gKQ3T7.jpg",
+    "w": 720,
+    "h": 1280,
+    "d": 4.0,
+    "audio": false
+   }
+  ]
+ },
+ {
+  "slug": "f1-blender-motion-design",
+  "title": "F1 Blender motion design",
+  "tags": "3D Motion \u00b7 Art Direction \u00b7 Motion Graphics",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/f1-blender-motion-design__00.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "video",
+    "src": "v/5GINW5HWoBD.mp4",
+    "poster": "v/5GINW5HWoBD.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 4.1,
+    "audio": true
+   },
+   {
+    "t": "text",
+    "v": "Epic video I've been working on. Took a while to make, and I had been posting some of the video parts here and there. But now it's finally out"
+   },
+   {
+    "t": "yt",
+    "id": "CNI30W-jf6E"
+   },
+   {
+    "t": "text",
+    "v": "Took about two weeks to complete the whole project"
+   },
+   {
+    "t": "loop",
+    "src": "p/f1-blender-motion-design__01.mp4",
+    "poster": "p/f1-blender-motion-design__01.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/f1-blender-motion-design__02.mp4",
+    "poster": "p/f1-blender-motion-design__02.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "img",
+    "src": "p/f1-blender-motion-design__03.webp",
+    "w": 1585,
+    "h": 1059
+   },
+   {
+    "t": "video",
+    "src": "v/IIMCJ-J9qUt.mp4",
+    "poster": "v/IIMCJ-J9qUt.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 3.0,
+    "audio": false
+   },
+   {
+    "t": "video",
+    "src": "v/7CfwK64pewR.mp4",
+    "poster": "v/7CfwK64pewR.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 4.8,
+    "audio": false
+   },
+   {
+    "t": "text",
+    "v": "MOODBOARD"
+   },
+   {
+    "t": "text",
+    "v": "Some clips of the making of it featuring Embergen and Blender"
+   },
+   {
+    "t": "video",
+    "src": "v/9vfPTj3SF3k.mp4",
+    "poster": "v/9vfPTj3SF3k.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 10.5,
+    "audio": false
+   },
+   {
+    "t": "video",
+    "src": "v/ASGNFndP8GH.mp4",
+    "poster": "v/ASGNFndP8GH.jpg",
+    "w": 720,
+    "h": 1280,
+    "d": 11.0,
+    "audio": true
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-maybach-gls-600-cgi",
+  "title": "Mercedes-Maybach GLS 600 CGI",
+  "tags": "3D Motion \u00b7 CGI \u00b7 Motion Graphics",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "video",
+    "src": "v/A923P2pCDT8.mp4",
+    "poster": "v/A923P2pCDT8.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 7.4,
+    "audio": false
+   },
+   {
+    "t": "text",
+    "v": "New project of the Mercedes-Maybach GLS 600 unofficial Commercial Made in Blender and Fusion/Davinci Resolve"
+   },
+   {
+    "t": "vimeo",
+    "id": "1199829500"
+   },
+   {
+    "t": "text",
+    "v": "Took about two weeks to complete the whole project"
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__00.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__00.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__01.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__01.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__02.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__02.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__03.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__03.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__04.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__04.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__05.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__05.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__06.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__06.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__07.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__07.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__08.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__08.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__09.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__09.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-maybach-gls-600-cgi__10.webp",
+    "w": 1295,
+    "h": 971
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-maybach-gls-600-cgi__11.webp",
+    "w": 1090,
+    "h": 609
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-maybach-gls-600-cgi__12.webp",
+    "w": 1308,
+    "h": 738
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__13.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__13.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-maybach-gls-600-cgi__14.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__14.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "text",
+    "v": "MOODBOARD"
+   },
+   {
+    "t": "text",
+    "v": "Some early concepts that didn't make the final cut. Behind the scenes"
+   }
+  ]
+ },
+ {
+  "slug": "arnold-son-watch-assembly-animation",
+  "title": "Arnold & Son watch assembly",
+  "tags": "3D Modeling \u00b7 3D Motion \u00b7 CGI",
+  "cat": "watches",
+  "items": [
+   {
+    "t": "text",
+    "v": "A new Arnold & Son watch assembly animation project."
+   },
+   {
+    "t": "text",
+    "v": "Modeled in Plasticity and rendered in Blender"
+   },
+   {
+    "t": "vimeo",
+    "id": "1199804917"
+   },
+   {
+    "t": "video",
+    "src": "v/EKZ7r5vSQcp.mp4",
+    "poster": "v/EKZ7r5vSQcp.jpg",
+    "w": 1024,
+    "h": 1280,
+    "d": 4.7,
+    "audio": false
+   },
+   {
+    "t": "text",
+    "v": "The entire project lasted 15 days. A week for modeling then the rest of the days for animating and rendering"
+   },
+   {
+    "t": "loop",
+    "src": "p/arnold-son-watch-assembly-animation__00.mp4",
+    "poster": "p/arnold-son-watch-assembly-animation__00.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/arnold-son-watch-assembly-animation__01.mp4",
+    "poster": "p/arnold-son-watch-assembly-animation__01.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/arnold-son-watch-assembly-animation__02.mp4",
+    "poster": "p/arnold-son-watch-assembly-animation__02.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/arnold-son-watch-assembly-animation__03.webp",
+    "w": 1526,
+    "h": 996
+   },
+   {
+    "t": "text",
+    "v": "PROCESS VIDEO"
+   },
+   {
+    "t": "text",
+    "v": "Every little piece was modeled in Plasticity."
+   },
+   {
+    "t": "text",
+    "v": "Then modeling the wrist and texturing and animating the watch done in Blender Finally I used Davinci Resolve for the slow mo effect and coloring"
+   },
+   {
+    "t": "video",
+    "src": "v/UIxgv5fiqPU.mp4",
+    "poster": "v/UIxgv5fiqPU.jpg",
+    "w": 720,
+    "h": 1280,
+    "d": 45.7,
+    "audio": true
+   },
+   {
+    "t": "video",
+    "src": "v/GaQds_dAuUK.mp4",
+    "poster": "v/GaQds_dAuUK.jpg",
+    "w": 1024,
+    "h": 1280,
+    "d": 2.2,
+    "audio": false
+   },
+   {
+    "t": "video",
+    "src": "v/3J-zLSXXjP3.mp4",
+    "poster": "v/3J-zLSXXjP3.jpg",
+    "w": 720,
+    "h": 900,
+    "d": 36.0,
+    "audio": true
+   },
+   {
+    "t": "video",
+    "src": "v/HE2nF6w-2dT.mp4",
+    "poster": "v/HE2nF6w-2dT.jpg",
+    "w": 720,
+    "h": 900,
+    "d": 28.6,
+    "audio": true
+   },
+   {
+    "t": "text",
+    "v": "MOODBOARD"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-gt-cgi-animation",
+  "title": "Mercedes-AMG GT CGI animation",
+  "tags": "3D Art \u00b7 3D Motion \u00b7 CGI",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "loop",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__00.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__00.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "text",
+    "v": "CGI Animation of Mercedes Benz AMG GT. All aspects of the project were made mainly in Blender, then Davinci Resolve for editing and some small color grading."
+   },
+   {
+    "t": "text",
+    "v": "The car model is from CGTrader"
+   },
+   {
+    "t": "yt",
+    "id": "xcJTJ746B74"
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__01.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__01.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__02.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__02.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__03.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__03.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__04.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__04.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__05.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__05.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__06.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__06.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "img",
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__07.webp",
+    "w": 1810,
+    "h": 949
+   },
+   {
+    "t": "text",
+    "v": "Behind the scenes of the animation"
+   },
+   {
+    "t": "video",
+    "src": "v/Q8fMSaT8Xdt.mp4",
+    "poster": "v/Q8fMSaT8Xdt.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 40.4,
+    "audio": true
+   },
+   {
+    "t": "text",
+    "v": "References for the project"
+   }
+  ]
+ },
+ {
+  "slug": "chevrolet-corvette-stringray-animation",
+  "title": "Chevrolet Corvette Stingray animation",
+  "tags": "3D Art \u00b7 3D Motion \u00b7 CGI",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/chevrolet-corvette-stringray-animation__00.webp",
+    "w": 1920,
+    "h": 1423
+   },
+   {
+    "t": "yt",
+    "id": "VpITeBrkmZI"
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__01.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__01.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__02.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__02.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__03.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__03.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__04.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__04.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__05.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__05.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__06.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__06.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__07.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__07.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__08.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__08.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__09.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__09.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__10.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__10.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__11.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__11.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__12.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__12.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/chevrolet-corvette-stringray-animation__13.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__13.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/chevrolet-corvette-stringray-animation__14.webp",
+    "w": 1516,
+    "h": 982
+   },
+   {
+    "t": "text",
+    "v": "Behind the scenes"
+   },
+   {
+    "t": "video",
+    "src": "v/2G9reWC7KMv.mp4",
+    "poster": "v/2G9reWC7KMv.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 36.0,
+    "audio": true
+   },
+   {
+    "t": "video",
+    "src": "v/C4w8iMNpXSX.mp4",
+    "poster": "v/C4w8iMNpXSX.jpg",
+    "w": 1280,
+    "h": 800,
+    "d": 31.5,
+    "audio": true
+   }
+  ]
+ },
+ {
+  "slug": "alfa-romeo-giulia-quadrifogli-cgi-animation",
+  "title": "Alfa Romeo Giulia Quadrifoglio CGI",
+  "tags": "3D Art \u00b7 3D Motion \u00b7 CGI",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "loop",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__00.mp4",
+    "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__00.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "text",
+    "v": "CGI Animation of Alfa Romeo Giulia Quadrifogli."
+   },
+   {
+    "t": "text",
+    "v": "All aspects of the project were made mainly in Blender, then Davinci Resolve for editing and some small color grading."
+   },
+   {
+    "t": "text",
+    "v": "The car model is from CGTrader"
+   },
+   {
+    "t": "yt",
+    "id": "ShUad3Kt9I0"
+   },
+   {
+    "t": "img",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__01.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__02.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__03.mp4",
+    "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__03.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__04.mp4",
+    "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__04.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__05.mp4",
+    "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__05.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__06.mp4",
+    "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__06.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__07.mp4",
+    "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__07.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__08.webp",
+    "w": 1362,
+    "h": 852
+   },
+   {
+    "t": "text",
+    "v": "Behind the scenes"
+   },
+   {
+    "t": "text",
+    "v": "Showing a couple of shots in Blender"
+   },
+   {
+    "t": "video",
+    "src": "v/K_yha84Ym7Z.mp4",
+    "poster": "v/K_yha84Ym7Z.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 23.4,
+    "audio": true
+   }
+  ]
+ },
+ {
+  "slug": "hublot-mp-11-cgi-renders",
+  "title": "Hublot MP-11 CGI renders",
+  "tags": "Product Design \u00b7 3D Art \u00b7 CGI",
+  "cat": "watches",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/hublot-mp-11-cgi-renders__00.webp",
+    "w": 1920,
+    "h": 9448
+   },
+   {
+    "t": "img",
+    "src": "p/hublot-mp-11-cgi-renders__01.webp",
+    "w": 1920,
+    "h": 4847
+   },
+   {
+    "t": "video",
+    "src": "v/ImIHDyCIvTU.mp4",
+    "poster": "v/ImIHDyCIvTU.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 34.6,
+    "audio": true
+   },
+   {
+    "t": "img",
+    "src": "p/hublot-mp-11-cgi-renders__02.webp",
+    "w": 1920,
+    "h": 2314
+   }
+  ]
+ },
+ {
+  "slug": "urwerk-geneve-3d-renders",
+  "title": "Urwerk Gen\u00e8ve 3D renders",
+  "tags": "3D Modeling \u00b7 CGI \u00b7 Visual Effects",
+  "cat": "watches",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__00.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__01.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__02.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__03.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__04.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__05.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__06.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/urwerk-geneve-3d-renders__07.webp",
+    "w": 1920,
+    "h": 2400
+   }
+  ]
+ },
+ {
+  "slug": "bugatti-chiron-unofficial-commercial",
+  "title": "Bugatti Chiron unofficial commercial",
+  "tags": "3D Motion \u00b7 Advertising \u00b7 CGI",
+  "cat": "cars",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/bugatti-chiron-unofficial-commercial__00.webp",
+    "w": 1920,
+    "h": 1705
+   },
+   {
+    "t": "img",
+    "src": "p/bugatti-chiron-unofficial-commercial__01.webp",
+    "w": 1920,
+    "h": 5246
+   },
+   {
+    "t": "loop",
+    "src": "p/bugatti-chiron-unofficial-commercial__02.mp4",
+    "poster": "p/bugatti-chiron-unofficial-commercial__02.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/bugatti-chiron-unofficial-commercial__03.mp4",
+    "poster": "p/bugatti-chiron-unofficial-commercial__03.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/bugatti-chiron-unofficial-commercial__04.mp4",
+    "poster": "p/bugatti-chiron-unofficial-commercial__04.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/bugatti-chiron-unofficial-commercial__05.mp4",
+    "poster": "p/bugatti-chiron-unofficial-commercial__05.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/bugatti-chiron-unofficial-commercial__06.webp",
+    "w": 1920,
+    "h": 1773
+   },
+   {
+    "t": "text",
+    "v": "Music Credits: The Epic 2_Rafael Krux_BB"
+   }
+  ]
+ },
+ {
+  "slug": "stardust-sedition",
+  "title": "Stardust Sedition",
+  "tags": "3D Art \u00b7 3D Motion \u00b7 CGI",
+  "cat": "fragrance",
+  "items": [
+   {
+    "t": "loop",
+    "src": "p/stardust-sedition__00.mp4",
+    "poster": "p/stardust-sedition__00.jpg",
+    "w": 720,
+    "h": 900
+   },
+   {
+    "t": "text",
+    "v": "New project of a Stardust Perfume Animation. Procedural texturing and some physics-based particle simulations rendered in Cycles for realistic light refraction."
+   },
+   {
+    "t": "text",
+    "v": "Made in Blender 3D"
+   },
+   {
+    "t": "vimeo",
+    "id": "1169314810"
+   },
+   {
+    "t": "img",
+    "src": "p/stardust-sedition__01.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "loop",
+    "src": "p/stardust-sedition__02.mp4",
+    "poster": "p/stardust-sedition__02.jpg",
+    "w": 720,
+    "h": 900
+   },
+   {
+    "t": "loop",
+    "src": "p/stardust-sedition__03.mp4",
+    "poster": "p/stardust-sedition__03.jpg",
+    "w": 720,
+    "h": 900
+   },
+   {
+    "t": "loop",
+    "src": "p/stardust-sedition__04.mp4",
+    "poster": "p/stardust-sedition__04.jpg",
+    "w": 720,
+    "h": 900
+   },
+   {
+    "t": "loop",
+    "src": "p/stardust-sedition__05.mp4",
+    "poster": "p/stardust-sedition__05.jpg",
+    "w": 720,
+    "h": 900
+   },
+   {
+    "t": "loop",
+    "src": "p/stardust-sedition__06.mp4",
+    "poster": "p/stardust-sedition__06.jpg",
+    "w": 720,
+    "h": 900
+   },
+   {
+    "t": "img",
+    "src": "p/stardust-sedition__07.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/stardust-sedition__08.webp",
+    "w": 1317,
+    "h": 771
+   },
+   {
+    "t": "text",
+    "v": "Viewport/ Final Render Side to side"
+   },
+   {
+    "t": "video",
+    "src": "v/DAv3vd4845I.mp4",
+    "poster": "v/DAv3vd4845I.jpg",
+    "w": 720,
+    "h": 900,
+    "d": 14.5,
+    "audio": false
+   },
+   {
+    "t": "text",
+    "v": "References"
+   }
+  ]
+ },
+ {
+  "slug": "asus-proart-commercial-blender-animation",
+  "title": "ASUS ProArt commercial",
+  "tags": "3D Art \u00b7 3D Motion \u00b7 CGI",
+  "cat": "laptops",
+  "items": [
+   {
+    "t": "vimeo",
+    "id": "1155676963"
+   },
+   {
+    "t": "text",
+    "v": "Animation Details"
+   },
+   {
+    "t": "text",
+    "v": "All aspects besides the modeling, were done in Blender 3D. The model of the laptop was provided by ASUS during a contest"
+   },
+   {
+    "t": "img",
+    "src": "p/asus-proart-commercial-blender-animation__00.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__01.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__01.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__02.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__02.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__03.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__03.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__04.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__04.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__05.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__05.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__06.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__06.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__07.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__07.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__08.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__08.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "text",
+    "v": "Exploded view of the laptop"
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__09.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__09.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__10.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__10.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/asus-proart-commercial-blender-animation__11.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "loop",
+    "src": "p/asus-proart-commercial-blender-animation__12.mp4",
+    "poster": "p/asus-proart-commercial-blender-animation__12.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/asus-proart-commercial-blender-animation__13.webp",
+    "w": 1271,
+    "h": 949
+   },
+   {
+    "t": "text",
+    "v": "Stylus"
+   },
+   {
+    "t": "text",
+    "v": "Moodboard for the project"
+   }
+  ]
+ },
+ {
+  "slug": "nebula-mist-cgi",
+  "title": "Nebula Mist CGI",
+  "tags": "3D Art \u00b7 3D Motion \u00b7 CGI",
+  "cat": "fragrance",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/nebula-mist-cgi__00.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "text",
+    "v": "A single, thick drop of liquid hits the surface of the bottle in slow motion and clings to the glass."
+   },
+   {
+    "t": "text",
+    "v": "Made in Blender 3D"
+   },
+   {
+    "t": "vimeo",
+    "id": "1169023147"
+   },
+   {
+    "t": "img",
+    "src": "p/nebula-mist-cgi__01.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__02.mp4",
+    "poster": "p/nebula-mist-cgi__02.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__03.mp4",
+    "poster": "p/nebula-mist-cgi__03.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__04.mp4",
+    "poster": "p/nebula-mist-cgi__04.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__05.mp4",
+    "poster": "p/nebula-mist-cgi__05.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__06.mp4",
+    "poster": "p/nebula-mist-cgi__06.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__07.mp4",
+    "poster": "p/nebula-mist-cgi__07.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__08.mp4",
+    "poster": "p/nebula-mist-cgi__08.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "loop",
+    "src": "p/nebula-mist-cgi__09.mp4",
+    "poster": "p/nebula-mist-cgi__09.jpg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/nebula-mist-cgi__10.webp",
+    "w": 1302,
+    "h": 840
+   },
+   {
+    "t": "text",
+    "v": "Behind the scenes"
+   },
+   {
+    "t": "video",
+    "src": "v/VMKESvU6zUH.mp4",
+    "poster": "v/VMKESvU6zUH.jpg",
+    "w": 720,
+    "h": 900,
+    "d": 10.7,
+    "audio": true
+   },
+   {
+    "t": "text",
+    "v": "References"
+   }
+  ]
+ },
+ {
+  "slug": "watch-cgi-renders",
+  "title": "Watch CGI renders",
+  "tags": "3D Art \u00b7 3D Modeling \u00b7 CGI",
+  "cat": "watches",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__00.webp",
+    "w": 1620,
+    "h": 2025
+   },
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__01.webp",
+    "w": 1620,
+    "h": 2025
+   },
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__02.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "vimeo",
+    "id": "1164855253"
+   },
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__03.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__04.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__05.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__06.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/watch-cgi-renders__07.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "text",
+    "v": "A little Behind the scenes of the animation"
+   },
+   {
+    "t": "video",
+    "src": "v/6fgcUkyZ-du.mp4",
+    "poster": "v/6fgcUkyZ-du.jpg",
+    "w": 720,
+    "h": 900,
+    "d": 16.5,
+    "audio": true
+   }
+  ]
+ },
+ {
+  "slug": "scorpio-perfume-commercial",
+  "title": "Scorpio perfume commercial",
+  "tags": "Advertising \u00b7 3D Art \u00b7 CGI",
+  "cat": "fragrance",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__00.webp",
+    "w": 1920,
+    "h": 1324
+   },
+   {
+    "t": "yt",
+    "id": "fUYRum43w_M"
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__01.webp",
+    "w": 1920,
+    "h": 2995
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__02.webp",
+    "w": 1920,
+    "h": 1361
+   },
+   {
+    "t": "loop",
+    "src": "p/scorpio-perfume-commercial__03.mp4",
+    "poster": "p/scorpio-perfume-commercial__03.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/scorpio-perfume-commercial__04.mp4",
+    "poster": "p/scorpio-perfume-commercial__04.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/scorpio-perfume-commercial__05.mp4",
+    "poster": "p/scorpio-perfume-commercial__05.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "loop",
+    "src": "p/scorpio-perfume-commercial__06.mp4",
+    "poster": "p/scorpio-perfume-commercial__06.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__07.webp",
+    "w": 1920,
+    "h": 1409
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__08.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__09.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__10.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__11.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/scorpio-perfume-commercial__12.webp",
+    "w": 1920,
+    "h": 1147
+   }
+  ]
+ },
+ {
+  "slug": "fashion-brand-runway",
+  "title": "Fashion brand runway",
+  "tags": "Fashion \u00b7 Advertising \u00b7 3D Motion",
+  "cat": "3d",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/fashion-brand-runway__00.webp",
+    "w": 1920,
+    "h": 1806
+   },
+   {
+    "t": "img",
+    "src": "p/fashion-brand-runway__01.webp",
+    "w": 1920,
+    "h": 2883
+   },
+   {
+    "t": "img",
+    "src": "p/fashion-brand-runway__02.webp",
+    "w": 1920,
+    "h": 1160
+   },
+   {
+    "t": "loop",
+    "src": "p/fashion-brand-runway__03.mp4",
+    "poster": "p/fashion-brand-runway__03.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/fashion-brand-runway__04.mp4",
+    "poster": "p/fashion-brand-runway__04.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/fashion-brand-runway__05.mp4",
+    "poster": "p/fashion-brand-runway__05.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/fashion-brand-runway__06.mp4",
+    "poster": "p/fashion-brand-runway__06.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/fashion-brand-runway__07.mp4",
+    "poster": "p/fashion-brand-runway__07.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/fashion-brand-runway__08.webp",
+    "w": 1920,
+    "h": 336
+   },
+   {
+    "t": "img",
+    "src": "p/fashion-brand-runway__09.webp",
+    "w": 1920,
+    "h": 2266
+   },
+   {
+    "t": "video",
+    "src": "v/Jv7biTXQ3wD.mp4",
+    "poster": "v/Jv7biTXQ3wD.jpg",
+    "w": 1280,
+    "h": 720,
+    "d": 30.5,
+    "audio": false
+   }
+  ]
+ },
+ {
+  "slug": "jewelry-rings-renders",
+  "title": "Jewelry rings renders",
+  "tags": "3D Art \u00b7 Fashion \u00b7 CGI",
+  "cat": "3d",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__00.webp",
+    "w": 1920,
+    "h": 2151
+   },
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__01.webp",
+    "w": 1920,
+    "h": 2668
+   },
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__02.webp",
+    "w": 1920,
+    "h": 3593
+   },
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__03.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__04.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__05.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__06.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/jewelry-rings-renders__07.webp",
+    "w": 1920,
+    "h": 997
+   }
+  ]
+ },
+ {
+  "slug": "benromach-whisky-cgi-renders",
+  "title": "Benromach whisky CGI renders",
+  "tags": "Advertising \u00b7 Product Design \u00b7 3D Art",
+  "cat": "fragrance",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__00.webp",
+    "w": 1920,
+    "h": 1687
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__01.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__02.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__03.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__04.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__05.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__06.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__07.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__08.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__09.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__10.webp",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "t": "loop",
+    "src": "p/benromach-whisky-cgi-renders__11.mp4",
+    "poster": "p/benromach-whisky-cgi-renders__11.jpg",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "t": "img",
+    "src": "p/benromach-whisky-cgi-renders__12.webp",
+    "w": 1920,
+    "h": 1080
+   }
+  ]
+ },
+ {
+  "slug": "jack-daniels-whiskey-render",
+  "title": "Jack Daniel's whiskey render",
+  "tags": "3D Art \u00b7 3D Modeling \u00b7 CGI",
+  "cat": "fragrance",
+  "items": [
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__00.webp",
+    "w": 1920,
+    "h": 2937
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__01.webp",
+    "w": 1920,
+    "h": 2497
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__02.webp",
+    "w": 1920,
+    "h": 3020
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__03.webp",
+    "w": 1920,
+    "h": 5117
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__04.webp",
+    "w": 1920,
+    "h": 4026
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__05.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__06.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__07.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__08.webp",
+    "w": 1920,
+    "h": 2400
+   },
+   {
+    "t": "img",
+    "src": "p/jack-daniels-whiskey-render__09.webp",
+    "w": 1920,
+    "h": 1098
+   }
+  ]
+ }
+]
