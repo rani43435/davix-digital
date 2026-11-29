@@ -370,9 +370,10 @@ footer{margin-top:0}
 def films_page():
     r = ''
     items = []
+    EX = set(json.load(open(os.path.join(ROOT, 'films_exclude.json'))))  # Blender / behind-the-scenes clips stay on project pages only
     for p in P:
         for it in p['items']:
-            if it['t'] in ('loop', 'video'):
+            if it['t'] in ('loop', 'video') and it['src'] not in EX:
                 items.append(dict(src=it['src'], poster=it['poster'], w=it['w'], h=it['h'], audio=bool(it.get('audio')),
                                   slug=p['slug'], title=p['title'], cat=p['cat']))
     covers = {k: next((f'covers/{p["slug"]}.webp' for p in P if p['cat'] == k), '') for k, _ in CATS}
@@ -383,7 +384,7 @@ def films_page():
                  for k, v in [('all', 'All')] + CATS)
     body = head('Films · Davix Digital', 'Every film, loop and animation by Davix Digital, sorted like the Instagram highlights.', r, FILMS_CSS) + chrome(r, dark=True) + f'''
 <main>
-  <section class="fhead"><h1 class="h1">Films.</h1><p>Every film, loop and animation. Tap one to watch them like stories.</p></section>
+  <section class="fhead"><h1 class="h1">Films.</h1><p>Final renders only. Tap one to watch them like stories; the making-of lives on each project page.</p></section>
   <div class="hl" id="hl">{hl}</div>
   <p class="fcount" id="fcount"></p>
   <div class="wall" id="wall"><div class="cols" id="cols"></div></div>
