@@ -80,7 +80,8 @@
     "w": 1280,
     "h": 720,
     "d": 2.3,
-    "audio": false
+    "audio": false,
+    "films": false
    },
    {
     "t": "video",
@@ -89,13 +90,15 @@
     "w": 1280,
     "h": 720,
     "d": 1.9,
-    "audio": false
+    "audio": false,
+    "films": false
    },
    {
     "t": "text",
     "v": "MOODBOARD"
    }
-  ]
+  ],
+  "cover": "covers/mercedes-benz.webp"
  },
  {
   "slug": "bmw-m5",
@@ -127,7 +130,8 @@
     "w": 1080,
     "h": 1080
    }
-  ]
+  ],
+  "cover": "covers/bmw-m5.webp"
  },
  {
   "slug": "nissan-ariya-1",
@@ -201,7 +205,8 @@
     "w": 1920,
     "h": 1920
    }
-  ]
+  ],
+  "cover": "covers/nissan-ariya-1.webp"
  },
  {
   "slug": "nissan-ariya",
@@ -233,7 +238,8 @@
     "w": 1080,
     "h": 1080
    }
-  ]
+  ],
+  "cover": "covers/nissan-ariya.webp"
  },
  {
   "slug": "bentley-batur",
@@ -271,7 +277,8 @@
     "w": 1920,
     "h": 1920
    }
-  ]
+  ],
+  "cover": "covers/bentley-batur.webp"
  },
  {
   "slug": "arnold-son-renders",
@@ -333,7 +340,8 @@
     "w": 1920,
     "h": 2400
    }
-  ]
+  ],
+  "cover": "covers/arnold-son-renders.webp"
  },
  {
   "slug": "particles-messi",
@@ -417,9 +425,11 @@
     "w": 720,
     "h": 1280,
     "d": 4.0,
-    "audio": false
+    "audio": false,
+    "films": false
    }
-  ]
+  ],
+  "cover": "covers/particles-messi.webp"
  },
  {
   "slug": "f1-blender-motion-design",
@@ -490,7 +500,8 @@
     "w": 1280,
     "h": 720,
     "d": 4.8,
-    "audio": false
+    "audio": false,
+    "films": false
    },
    {
     "t": "text",
@@ -507,7 +518,8 @@
     "w": 1280,
     "h": 720,
     "d": 10.5,
-    "audio": false
+    "audio": false,
+    "films": false
    },
    {
     "t": "video",
@@ -516,9 +528,11 @@
     "w": 720,
     "h": 1280,
     "d": 11.0,
-    "audio": true
+    "audio": true,
+    "films": false
    }
-  ]
+  ],
+  "cover": "covers/f1-blender-motion-design.webp"
  },
  {
   "slug": "mercedes-maybach-gls-600-cgi",
@@ -640,14 +654,16 @@
     "src": "p/mercedes-maybach-gls-600-cgi__13.mp4",
     "poster": "p/mercedes-maybach-gls-600-cgi__13.jpg",
     "w": 1280,
-    "h": 720
+    "h": 720,
+    "films": false
    },
    {
     "t": "loop",
     "src": "p/mercedes-maybach-gls-600-cgi__14.mp4",
     "poster": "p/mercedes-maybach-gls-600-cgi__14.jpg",
     "w": 1280,
-    "h": 720
+    "h": 720,
+    "films": false
    },
    {
     "t": "text",
@@ -657,7 +673,8 @@
     "t": "text",
     "v": "Some early concepts that didn't make the final cut. Behind the scenes"
    }
-  ]
+  ],
+  "cover": "covers/mercedes-maybach-gls-600-cgi.webp"
  },
  {
   "slug": "arnold-son-watch-assembly-animation",
@@ -736,7 +753,8 @@
     "w": 720,
     "h": 1280,
     "d": 45.7,
-    "audio": true
+    "audio": true,
+    "films": false
    },
    {
     "t": "video",
@@ -754,7 +772,8 @@
     "w": 720,
     "h": 900,
     "d": 36.0,
-    "audio": true
+    "audio": true,
+    "films": false
    },
    {
     "t": "video",
@@ -763,13 +782,15 @@
     "w": 720,
     "h": 900,
     "d": 28.6,
-    "audio": true
+    "audio": true,
+    "films": false
    },
    {
     "t": "text",
     "v": "MOODBOARD"
    }
-  ]
+  ],
+  "cover": "covers/arnold-son-watch-assembly-animation.webp"
  },
  {
   "slug": "mercedes-benz-amg-gt-cgi-animation",
@@ -855,13 +876,15 @@
     "w": 1280,
     "h": 720,
     "d": 40.4,
-    "audio": true
+    "audio": true,
+    "films": false
    },
    {
     "t": "text",
     "v": "References for the project"
    }
-  ]
+  ],
+  "cover": "covers/mercedes-benz-amg-gt-cgi-animation.webp"
  },
  {
   "slug": "chevrolet-corvette-stringray-animation",
@@ -987,7 +1010,8 @@
     "w": 1280,
     "h": 720,
     "d": 36.0,
-    "audio": true
+    "audio": true,
+    "films": false
    },
    {
     "t": "video",
@@ -996,9 +1020,11 @@
     "w": 1280,
     "h": 800,
     "d": 31.5,
-    "audio": true
+    "audio": true,
+    "films": false
    }
-  ]
+  ],
+  "cover": "covers/chevrolet-corvette-stringray-animation.webp"
  },
  {
   "slug": "alfa-romeo-giulia-quadrifogli-cgi-animation",
@@ -1097,9 +1123,11 @@
     "w": 1280,
     "h": 720,
     "d": 23.4,
-    "audio": true
+    "audio": true,
+    "films": false
    }
-  ]
+  ],
+  "cover": "covers/alfa-romeo-giulia-quadrifogli-cgi-animation.webp"
  },
  {
   "slug": "hublot-mp-11-cgi-renders",
@@ -1126,7 +1154,8 @@
     "w": 1280,
     "h": 720,
     "d": 34.6,
-    "audio": true
+    "audio": true,
+    "films": false
    },
    {
     "t": "img",
@@ -1134,7 +1163,8 @@
     "w": 1920,
     "h": 2314
    }
-  ]
+  ],
+  "cover": "covers/hublot-mp-11-cgi-renders.webp"
  },
  {
   "slug": "urwerk-geneve-3d-renders",
@@ -1190,7 +1220,8 @@
     "w": 1920,
     "h": 2400
    }
-  ]
+  ],
+  "cover": "covers/urwerk-geneve-3d-renders.webp"
  },
  {
   "slug": "bugatti-chiron-unofficial-commercial",
@@ -1248,7 +1279,8 @@
     "t": "text",
     "v": "Music Credits: The Epic 2_Rafael Krux_BB"
    }
-  ]
+  ],
+  "cover": "covers/bugatti-chiron-unofficial-commercial.webp"
  },
  {
   "slug": "stardust-sedition",
@@ -1339,13 +1371,15 @@
     "w": 720,
     "h": 900,
     "d": 14.5,
-    "audio": false
+    "audio": false,
+    "films": false
    },
    {
     "t": "text",
     "v": "References"
    }
-  ]
+  ],
+  "cover": "covers/stardust-sedition.webp"
  },
  {
   "slug": "asus-proart-commercial-blender-animation",
@@ -1472,7 +1506,8 @@
     "t": "text",
     "v": "Moodboard for the project"
    }
-  ]
+  ],
+  "cover": "covers/asus-proart-commercial-blender-animation.webp"
  },
  {
   "slug": "nebula-mist-cgi",
@@ -1516,7 +1551,8 @@
     "src": "p/nebula-mist-cgi__03.mp4",
     "poster": "p/nebula-mist-cgi__03.jpg",
     "w": 1080,
-    "h": 1350
+    "h": 1350,
+    "films": false
    },
    {
     "t": "loop",
@@ -1530,7 +1566,8 @@
     "src": "p/nebula-mist-cgi__05.mp4",
     "poster": "p/nebula-mist-cgi__05.jpg",
     "w": 1080,
-    "h": 1350
+    "h": 1350,
+    "films": false
    },
    {
     "t": "loop",
@@ -1544,7 +1581,8 @@
     "src": "p/nebula-mist-cgi__07.mp4",
     "poster": "p/nebula-mist-cgi__07.jpg",
     "w": 1080,
-    "h": 1350
+    "h": 1350,
+    "films": false
    },
    {
     "t": "loop",
@@ -1558,7 +1596,8 @@
     "src": "p/nebula-mist-cgi__09.mp4",
     "poster": "p/nebula-mist-cgi__09.jpg",
     "w": 1080,
-    "h": 1350
+    "h": 1350,
+    "films": false
    },
    {
     "t": "img",
@@ -1577,13 +1616,15 @@
     "w": 720,
     "h": 900,
     "d": 10.7,
-    "audio": true
+    "audio": true,
+    "films": false
    },
    {
     "t": "text",
     "v": "References"
    }
-  ]
+  ],
+  "cover": "covers/nebula-mist-cgi.webp"
  },
  {
   "slug": "watch-cgi-renders",
@@ -1654,9 +1695,11 @@
     "w": 720,
     "h": 900,
     "d": 16.5,
-    "audio": true
+    "audio": true,
+    "films": false
    }
-  ]
+  ],
+  "cover": "covers/watch-cgi-renders.webp"
  },
  {
   "slug": "scorpio-perfume-commercial",
@@ -1750,7 +1793,8 @@
     "w": 1920,
     "h": 1147
    }
-  ]
+  ],
+  "cover": "covers/scorpio-perfume-commercial.webp"
  },
  {
   "slug": "fashion-brand-runway",
@@ -1830,9 +1874,11 @@
     "w": 1280,
     "h": 720,
     "d": 30.5,
-    "audio": false
+    "audio": false,
+    "films": false
    }
-  ]
+  ],
+  "cover": "covers/fashion-brand-runway.webp"
  },
  {
   "slug": "jewelry-rings-renders",
@@ -1888,7 +1934,8 @@
     "w": 1920,
     "h": 997
    }
-  ]
+  ],
+  "cover": "covers/jewelry-rings-renders.webp"
  },
  {
   "slug": "benromach-whisky-cgi-renders",
@@ -1975,7 +2022,8 @@
     "w": 1920,
     "h": 1080
    }
-  ]
+  ],
+  "cover": "covers/benromach-whisky-cgi-renders.webp"
  },
  {
   "slug": "jack-daniels-whiskey-render",
@@ -2043,6 +2091,7 @@
     "w": 1920,
     "h": 1098
    }
-  ]
+  ],
+  "cover": "covers/jack-daniels-whiskey-render.webp"
  }
 ]

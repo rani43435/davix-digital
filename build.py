@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the project pages, the all-projects page and the films page from projects.json."""
-import json, html, os
+import json, html, os, re, glob
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 P = json.load(open(os.path.join(ROOT, 'projects.json')))
@@ -214,8 +214,8 @@ def project_page(i, p):
 </div>
 <div class="wrap">
   <div class="nextprev">
-    <a class="media r32 np rv" href="{prv["slug"]}.html"><img src="{r}covers/{prv["slug"]}.webp" alt="" loading="lazy"><div class="cap"><span>Previous project</span><div class="h4">{e(prv["title"])}</div></div></a>
-    <a class="media r32 np rv" href="{nxt["slug"]}.html"><img src="{r}covers/{nxt["slug"]}.webp" alt="" loading="lazy"><div class="cap"><span>Next project</span><div class="h4">{e(nxt["title"])}</div></div></a>
+    <a class="media r32 np rv" href="{prv["slug"]}.html"><img src="{r}{prv.get("cover", "covers/" + prv["slug"] + ".webp")}" alt="" loading="lazy"><div class="cap"><span>Previous project</span><div class="h4">{e(prv["title"])}</div></div></a>
+    <a class="media r32 np rv" href="{nxt["slug"]}.html"><img src="{r}{nxt.get("cover", "covers/" + nxt["slug"] + ".webp")}" alt="" loading="lazy"><div class="cap"><span>Next project</span><div class="h4">{e(nxt["title"])}</div></div></a>
   </div>
   <div class="btns" style="justify-content:center;margin-top:32px"><a class="btn b-dark" href="{r}work.html">All projects</a><a class="btn b-grey" href="{r}films.html">All films</a></div>
 </div>
@@ -264,10 +264,10 @@ def work_page():
         pv = preview(p)
         prev_src = pv['src'] if pv else ''
         imgs, anims, films = counts(p)
-        rows.append(f'<a class="it" href="projects/{p["slug"]}.html" data-cat="{p["cat"]}" data-cover="covers/{p["slug"]}.webp" data-prev="{e(prev_src)}">'
-                    f'<span class="no">{n:02d}</span><span class="th"><img src="covers/{p["slug"]}.webp" alt="" loading="lazy"></span><span class="t">{e(p["title"])}</span>'
+        rows.append(f'<a class="it" href="projects/{p["slug"]}.html" data-cat="{p["cat"]}" data-cover="{p.get("cover", "covers/" + p["slug"] + ".webp")}" data-prev="{e(prev_src)}">'
+                    f'<span class="no">{n:02d}</span><span class="th"><img src="{p.get("cover", "covers/" + p["slug"] + ".webp")}" alt="" loading="lazy"></span><span class="t">{e(p["title"])}</span>'
                     f'<span class="c"><b>{e(CATN[p["cat"]])}</b>{imgs + anims} pieces{" · film" if films else ""}</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>')
-        cards.append(f'<a class="card rv" href="projects/{p["slug"]}.html" data-cat="{p["cat"]}"><div class="media"><img src="covers/{p["slug"]}.webp" alt="" loading="lazy"></div><h3>{e(p["title"])}</h3><p>{e(p["tags"])}</p></a>')
+        cards.append(f'<a class="card rv" href="projects/{p["slug"]}.html" data-cat="{p["cat"]}"><div class="media"><img src="{p.get("cover", "covers/" + p["slug"] + ".webp")}" alt="" loading="lazy"></div><h3>{e(p["title"])}</h3><p>{e(p["tags"])}</p></a>')
     segs = '<button aria-pressed="true" data-c="all">All</button>' + ''.join(f'<button aria-pressed="false" data-c="{k}">{v}</button>' for k, v in CATS)
     body = head('All projects · Davix Digital', 'Every Davix Digital project: cars, watches, 3D, fragrance and laptops.', r, WORK_CSS) + chrome(r) + f'''
 <main class="wrap">
@@ -370,12 +370,11 @@ footer{margin-top:0}
 def films_page():
     r = ''
     items = []
-    EX = set(json.load(open(os.path.join(ROOT, 'films_exclude.json'))))  # Blender / behind-the-scenes clips stay on project pages only
     for p in P:
         for it in p['items']:
-            if it['t'] in ('loop', 'video') and it['src'] not in EX:
+            if it['t'] in ('loop', 'video') and it.get('films', True):  # making-of clips are marked films:false
                 items.append(dict(src=it['src'], poster=it['poster'], w=it['w'], h=it['h'], audio=bool(it.get('audio')),
-                                  slug=p['slug'], title=p['title'], cat=p['cat']))
+                                  slug=p['slug'], title=p['title'], cat=p['cat'], cover=p.get('cover', 'covers/' + p['slug'] + '.webp')))
     covers = {k: next((f'covers/{p["slug"]}.webp' for p in P if p['cat'] == k), '') for k, _ in CATS}
     covers['all'] = 'covers/mercedes-benz-amg-gt-cgi-animation.webp'
     covers['cars'] = 'covers/bmw-m5.webp'; covers['watches'] = 'covers/watch-cgi-renders.webp'; covers['3d'] = 'covers/particles-messi.webp'
@@ -440,7 +439,7 @@ function show(i) {
   const win = 30, s = Math.max(0, Math.min(idx - 15, list.length - win));
   bars.innerHTML = list.slice(s, s + win).map((_, j) => `<i class="${s + j < idx ? 'done' : ''}"><b></b></i>`).join('');
   sv.src = it.src; sv.poster = it.poster; sv.loop = false; setMute(); sv.currentTime = 0; sv.play().catch(()=>{});
-  $('#sImg').src = 'covers/' + it.slug + '.webp'; $('#sLink').textContent = it.title; $('#sLink').href = 'projects/' + it.slug + '.html';
+  $('#sImg').src = it.cover; $('#sLink').textContent = it.title; $('#sLink').href = 'projects/' + it.slug + '.html';
   $('#sCat').textContent = NAMES[it.cat]; $('#sGo').href = 'projects/' + it.slug + '.html';
   cancelAnimationFrame(timer); t0 = performance.now(); progress(s);
 }
@@ -472,8 +471,42 @@ const hc = location.hash.slice(1); if (NAMES[hc]) { const b = $(`#hl button[data
     open(os.path.join(ROOT, 'films.html'), 'w').write(body)
 
 
+def media_tag(m, extra='', video_attrs='muted loop playsinline data-auto', alt=''):
+    if not m: return ''
+    if re.search(r'\.(mp4|webm|mov)$', m['src'], re.I):
+        return f'<video{extra} src="{e(m["src"])}" poster="{e(m.get("poster", ""))}" {video_attrs}></video>'
+    return f'<img{extra} src="{e(m["src"])}" alt="{e(alt)}" loading="lazy">'
+
+
+def home_page():
+    S = json.load(open(os.path.join(ROOT, 'site.json')))
+    t = open(os.path.join(ROOT, 'index.tpl.html')).read()
+    t = t.replace('{{HERO:hero}}', media_tag(S['hero'], ' id="heroVid"', 'autoplay muted loop playsinline'))
+    t = t.replace('{{FILM:film}}', media_tag(S['film'], ' id="filmVid"'))
+    t = t.replace('{{HOLD:hold}}', media_tag(S['hold'], ' id="holdVid"', 'muted loop playsinline preload="auto"'))
+    for k in ['story_big', 'story_tall', 'story_low', 'package', 'lead', 'split', 'wide', 'duo1', 'duo2']:
+        t = t.replace('{{M:' + k + '}}', media_tag(S[k]))
+    js = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
+    projs = [dict(slug=p['slug'], title=p['title'], tags=p['tags'], cat=p['cat'], cover=p.get('cover', 'covers/' + p['slug'] + '.webp')) for p in P]
+    t = t.replace('{{PROJECTS}}', js(projs)).replace('{{HL}}', js(S['highlights'])).replace('{{PIPE}}', js(S['pipeline'])).replace('{{QUAD}}', js(S['quad']))
+    bys = {p['slug']: p for p in P}
+    def cmp_row(c, kind):
+        p = bys.get(c['slug'])
+        if not p: return None
+        imgs, anims, films = counts(p)
+        pl = lambda n, w: f'{n} {w}' + ('' if n == 1 else 's')
+        return [c['media'], c['title'], c['sub'], c['slug'], ['Film' if films else 'Stills'] + p['tags'].split(' · '),
+                [[CATN[p['cat']], 'Category'], [pl(imgs, 'render') + ' · ' + pl(anims, 'animation'), 'On the project page'], ['Yes' if films else 'No', 'Full film included']]]
+    cmp = {k: [r for r in (cmp_row(c, k) for c in S['compare'][k]) if r] for k in ('films', 'stills')}
+    t = t.replace('{{CMP}}', js(cmp))
+    open(os.path.join(ROOT, 'index.html'), 'w').write(t)
+
+
 if __name__ == '__main__':
     os.makedirs(os.path.join(ROOT, 'projects'), exist_ok=True)
+    keep = {p['slug'] + '.html' for p in P}
+    for f in glob.glob(os.path.join(ROOT, 'projects', '*.html')):
+        if os.path.basename(f) not in keep: os.remove(f)  # project deleted in the dashboard
     for i, p in enumerate(P): project_page(i, p)
-    work_page(); films_page()
+    work_page(); films_page(); home_page()
     print('built', len(P), 'project pages + work.html + films.html')

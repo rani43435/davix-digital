@@ -1,0 +1,294 @@
+{
+ "hero": {
+  "src": "v/Bx6KsnvjV8m.mp4",
+  "poster": "v/Bx6KsnvjV8m.jpg"
+ },
+ "story_big": {
+  "src": "p/chevrolet-corvette-stringray-animation__09.mp4",
+  "poster": "p/chevrolet-corvette-stringray-animation__09.jpg"
+ },
+ "story_tall": {
+  "src": "p/arnold-son-watch-assembly-animation__00.mp4",
+  "poster": "p/arnold-son-watch-assembly-animation__00.jpg"
+ },
+ "story_low": {
+  "src": "p/mercedes-benz-amg-gt-cgi-animation__04.mp4",
+  "poster": "p/mercedes-benz-amg-gt-cgi-animation__04.jpg"
+ },
+ "package": {
+  "src": "p/bmw-m5__00.webp"
+ },
+ "film": {
+  "src": "p/chevrolet-corvette-stringray-animation__02.mp4",
+  "poster": "p/chevrolet-corvette-stringray-animation__02.jpg"
+ },
+ "lead": {
+  "src": "p/mercedes-maybach-gls-600-cgi__03.mp4",
+  "poster": "p/mercedes-maybach-gls-600-cgi__03.jpg"
+ },
+ "split": {
+  "src": "p/urwerk-geneve-3d-renders__00.webp"
+ },
+ "hold": {
+  "src": "p/f1-blender-motion-design__01.mp4",
+  "poster": "p/f1-blender-motion-design__01.jpg"
+ },
+ "wide": {
+  "src": "p/scorpio-perfume-commercial__04.mp4",
+  "poster": "p/scorpio-perfume-commercial__04.jpg"
+ },
+ "duo1": {
+  "src": "p/benromach-whisky-cgi-renders__02.webp"
+ },
+ "duo2": {
+  "src": "p/nebula-mist-cgi__08.mp4",
+  "poster": "p/nebula-mist-cgi__08.jpg"
+ },
+ "highlights": [
+  {
+   "media": {
+    "src": "p/mercedes-benz-amg-gt-cgi-animation__03.mp4",
+    "poster": "p/mercedes-benz-amg-gt-cgi-animation__03.jpg"
+   },
+   "film": "v/Q8fMSaT8Xdt.mp4",
+   "title": "Mercedes-AMG GT.",
+   "text": "A full CGI animation: studio reveal, interior and light sweeps.",
+   "slug": "mercedes-benz-amg-gt-cgi-animation"
+  },
+  {
+   "media": {
+    "src": "p/chevrolet-corvette-stringray-animation__12.mp4",
+    "poster": "p/chevrolet-corvette-stringray-animation__12.jpg"
+   },
+   "film": "v/2G9reWC7KMv.mp4",
+   "title": "Corvette Stingray.",
+   "text": "Cinematic car animation with dramatic studio lighting.",
+   "slug": "chevrolet-corvette-stringray-animation"
+  },
+  {
+   "media": {
+    "src": "p/scorpio-perfume-commercial__04.mp4",
+    "poster": "p/scorpio-perfume-commercial__04.jpg"
+   },
+   "film": "",
+   "title": "Scorpio perfume.",
+   "text": "A fragrance commercial built around a tiny planet.",
+   "slug": "scorpio-perfume-commercial"
+  },
+  {
+   "media": {
+    "src": "p/mercedes-maybach-gls-600-cgi__06.mp4",
+    "poster": "p/mercedes-maybach-gls-600-cgi__06.jpg"
+   },
+   "film": "",
+   "title": "Mercedes-Maybach GLS 600.",
+   "text": "Interior light, leather and a city at night.",
+   "slug": "mercedes-maybach-gls-600-cgi"
+  },
+  {
+   "media": {
+    "src": "p/fashion-brand-runway__06.mp4",
+    "poster": "p/fashion-brand-runway__06.jpg"
+   },
+   "film": "",
+   "title": "Fashion brand runway.",
+   "text": "3D motion and art direction for a fashion campaign.",
+   "slug": "fashion-brand-runway"
+  },
+  {
+   "media": {
+    "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__04.mp4",
+    "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__04.jpg"
+   },
+   "film": "v/K_yha84Ym7Z.mp4",
+   "title": "Alfa Romeo Giulia Quadrifoglio.",
+   "text": "Made mainly in Blender, edited and graded in DaVinci Resolve.",
+   "slug": "alfa-romeo-giulia-quadrifogli-cgi-animation"
+  }
+ ],
+ "pipeline": [
+  {
+   "src": "p/arnold-son-watch-assembly-animation__00.mp4",
+   "poster": "p/arnold-son-watch-assembly-animation__00.jpg"
+  },
+  {
+   "src": "p/jewelry-rings-renders__00.webp"
+  },
+  {
+   "src": "p/f1-blender-motion-design__01.mp4",
+   "poster": "p/f1-blender-motion-design__01.jpg"
+  }
+ ],
+ "quad": [
+  {
+   "title": "Cars.",
+   "media": {
+    "src": "p/nissan-ariya-1__00.webp"
+   },
+   "cat": "cars"
+  },
+  {
+   "title": "Watches.",
+   "media": {
+    "src": "p/watch-cgi-renders__00.webp"
+   },
+   "cat": "watches"
+  },
+  {
+   "title": "Fragrance.",
+   "media": {
+    "src": "p/nebula-mist-cgi__00.webp"
+   },
+   "cat": "fragrance"
+  },
+  {
+   "title": "Laptops.",
+   "media": {
+    "src": "p/asus-proart-commercial-blender-animation__00.webp"
+   },
+   "cat": "laptops"
+  }
+ ],
+ "compare": {
+  "films": [
+   {
+    "slug": "mercedes-benz-amg-gt-cgi-animation",
+    "media": {
+     "src": "p/mercedes-benz-amg-gt-cgi-animation__03.mp4",
+     "poster": "p/mercedes-benz-amg-gt-cgi-animation__03.jpg"
+    },
+    "title": "Mercedes-AMG GT",
+    "sub": "CGI animation"
+   },
+   {
+    "slug": "chevrolet-corvette-stringray-animation",
+    "media": {
+     "src": "p/chevrolet-corvette-stringray-animation__05.mp4",
+     "poster": "p/chevrolet-corvette-stringray-animation__05.jpg"
+    },
+    "title": "Chevrolet Corvette Stingray",
+    "sub": "CGI animation"
+   },
+   {
+    "slug": "alfa-romeo-giulia-quadrifogli-cgi-animation",
+    "media": {
+     "src": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__03.mp4",
+     "poster": "p/alfa-romeo-giulia-quadrifogli-cgi-animation__03.jpg"
+    },
+    "title": "Alfa Romeo Giulia Quadrifoglio",
+    "sub": "CGI animation"
+   },
+   {
+    "slug": "mercedes-maybach-gls-600-cgi",
+    "media": {
+     "src": "p/mercedes-maybach-gls-600-cgi__05.mp4",
+     "poster": "p/mercedes-maybach-gls-600-cgi__05.jpg"
+    },
+    "title": "Mercedes-Maybach GLS 600",
+    "sub": "Unofficial commercial"
+   },
+   {
+    "slug": "scorpio-perfume-commercial",
+    "media": {
+     "src": "p/scorpio-perfume-commercial__03.mp4",
+     "poster": "p/scorpio-perfume-commercial__03.jpg"
+    },
+    "title": "Scorpio perfume",
+    "sub": "Commercial"
+   },
+   {
+    "slug": "asus-proart-commercial-blender-animation",
+    "media": {
+     "src": "p/asus-proart-commercial-blender-animation__04.mp4",
+     "poster": "p/asus-proart-commercial-blender-animation__04.jpg"
+    },
+    "title": "ASUS ProArt",
+    "sub": "Commercial animation"
+   },
+   {
+    "slug": "nebula-mist-cgi",
+    "media": {
+     "src": "p/nebula-mist-cgi__06.mp4",
+     "poster": "p/nebula-mist-cgi__06.jpg"
+    },
+    "title": "Nebula Mist",
+    "sub": "Fragrance film"
+   },
+   {
+    "slug": "bugatti-chiron-unofficial-commercial",
+    "media": {
+     "src": "p/bugatti-chiron-unofficial-commercial__04.mp4",
+     "poster": "p/bugatti-chiron-unofficial-commercial__04.jpg"
+    },
+    "title": "Bugatti Chiron",
+    "sub": "Unofficial commercial"
+   }
+  ],
+  "stills": [
+   {
+    "slug": "bmw-m5",
+    "media": {
+     "src": "p/bmw-m5__01.webp"
+    },
+    "title": "BMW M5",
+    "sub": "CGI stills"
+   },
+   {
+    "slug": "bentley-batur",
+    "media": {
+     "src": "p/bentley-batur__00.webp"
+    },
+    "title": "Bentley Batur",
+    "sub": "Branding renders"
+   },
+   {
+    "slug": "urwerk-geneve-3d-renders",
+    "media": {
+     "src": "p/urwerk-geneve-3d-renders__01.webp"
+    },
+    "title": "Urwerk Gen\u00e8ve",
+    "sub": "3D renders"
+   },
+   {
+    "slug": "hublot-mp-11-cgi-renders",
+    "media": {
+     "src": "p/hublot-mp-11-cgi-renders__00.webp"
+    },
+    "title": "Hublot MP-11",
+    "sub": "CGI renders"
+   },
+   {
+    "slug": "benromach-whisky-cgi-renders",
+    "media": {
+     "src": "p/benromach-whisky-cgi-renders__00.webp"
+    },
+    "title": "Benromach whisky",
+    "sub": "CGI renders"
+   },
+   {
+    "slug": "jewelry-rings-renders",
+    "media": {
+     "src": "p/jewelry-rings-renders__01.webp"
+    },
+    "title": "Jewelry rings",
+    "sub": "Renders"
+   },
+   {
+    "slug": "jack-daniels-whiskey-render",
+    "media": {
+     "src": "p/jack-daniels-whiskey-render__00.webp"
+    },
+    "title": "Jack Daniel's whiskey",
+    "sub": "Render"
+   },
+   {
+    "slug": "nissan-ariya",
+    "media": {
+     "src": "p/nissan-ariya__00.webp"
+    },
+    "title": "Nissan Ariya",
+    "sub": "CGI stills"
+   }
+  ]
+ }
+}

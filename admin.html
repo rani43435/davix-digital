@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Davix Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23010205'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Mr+Dafoe&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#010205;--grey:#EEEFF2;--grey2:#D8D8DB;--mute:#6B6D70;--ok:#1f9d55;--bad:#d92d20;--blue:#1A44EA}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#F6F7F9;color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:12px;background:var(--grey);font-weight:500;white-space:nowrap;transition:background .15s}
+.btn:hover{background:var(--grey2)}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:#2b2c30}
+.btn.red{background:#fde8e7;color:var(--bad)}.btn.red:hover{background:#fbd3d0}
+.btn.sm{height:36px;padding:0 12px;border-radius:10px;font-size:14px}
+.btn[disabled]{opacity:.45;pointer-events:none}
+input[type=text],input[type=password],select,textarea{width:100%;height:44px;border:1px solid var(--grey2);border-radius:10px;padding:0 12px;background:#fff;font-size:16px}
+textarea{height:auto;min-height:84px;padding:10px 12px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:-1px;border-color:transparent}
+label.f{display:block;font-size:13px;color:var(--mute);margin:14px 0 6px}
+.script{font-family:"Mr Dafoe",cursive}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* connect */
+.connect{min-height:100vh;display:grid;place-items:center;padding:24px}
+.card{background:#fff;border-radius:24px;padding:clamp(24px,4vw,44px);box-shadow:0 1px 2px rgba(0,0,0,.04),0 20px 50px -30px rgba(0,0,0,.25)}
+.connect .card{width:min(560px,100%)}
+.connect h1{font-size:28px;font-weight:500;margin:0 0 6px;letter-spacing:-.01em}
+.connect .script{font-size:56px;line-height:.9;display:block;transform:rotate(-4deg);margin-bottom:8px}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:18px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:600;font-size:14px}
+.steps p{margin:4px 0 10px;color:var(--mute);font-size:14px}
+.err{color:var(--bad);font-size:14px;margin-top:10px;min-height:20px}
+
+/* app */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--grey)}
+.top .in{max-width:1400px;margin:0 auto;padding:12px clamp(14px,3vw,28px);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top .brand{font-weight:600;letter-spacing:.18em;font-size:14px}
+.tabs{display:flex;gap:4px;padding:4px;background:var(--grey);border-radius:12px}
+.tabs button{height:36px;padding:0 16px;border-radius:9px;font-weight:500;font-size:14px;color:var(--mute)}
+.tabs button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.top .sp{flex:1}
+.status{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--grey2)}
+.dot.ok{background:var(--ok)}.dot.work{background:#f5a524;animation:pulse 1s infinite}.dot.bad{background:var(--bad)}
+@keyframes pulse{50%{opacity:.35}}
+.wrap{max-width:1400px;margin:0 auto;padding:22px clamp(14px,3vw,28px) 120px}
+.hide{display:none!important}
+
+.cols{display:grid;grid-template-columns:330px minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+.plist{background:#fff;border-radius:20px;padding:12px;position:sticky;top:80px;max-height:calc(100vh - 100px);overflow:auto}
+@media(max-width:900px){.plist{position:static;max-height:none}}
+.plist h2,.sec h2{font-size:15px;font-weight:600;margin:6px 6px 12px;display:flex;justify-content:space-between;align-items:center}
+.prow{display:grid;grid-template-columns:22px 56px 1fr;gap:10px;align-items:center;padding:8px;border-radius:12px;cursor:pointer}
+.prow:hover{background:#F3F4F6}
+.prow.on{background:var(--ink);color:#fff}
+.prow.on small{color:#B0B1B6}
+.prow img{width:56px;height:42px;object-fit:cover;border-radius:8px;background:var(--grey)}
+.prow b{display:block;font-weight:500;font-size:14px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prow small{color:var(--mute);font-size:12px}
+.grip{cursor:grab;color:#A5A7AC;display:grid;place-items:center;height:32px;touch-action:none}
+.grip svg{width:16px;height:16px;fill:currentColor}
+.sortable-ghost{opacity:.35}
+.sortable-chosen{box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
+
+.editor{background:#fff;border-radius:20px;padding:clamp(16px,2.6vw,28px)}
+.ehead{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.ehead .grow{flex:1 1 260px}
+.meta3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.meta3{grid-template-columns:1fr}}
+.addbar{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 14px;align-items:center}
+.drop{border:2px dashed var(--grey2);border-radius:16px;padding:18px;text-align:center;color:var(--mute);font-size:14px;transition:background .15s,border-color .15s}
+.drop.over{background:#EEF2FF;border-color:var(--blue);color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin-top:14px}
+.tile{position:relative;background:#F3F4F6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.tile .th{position:relative;aspect-ratio:4/3;background:#111}
+.tile .th img,.tile .th video{width:100%;height:100%;object-fit:cover;display:block}
+.tile .badge{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-weight:500;padding:3px 8px;border-radius:6px;letter-spacing:.02em}
+.tile .star{position:absolute;right:8px;top:8px;background:#f5a524;color:#000;font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px}
+.tile .grip{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:44px;height:26px;border-radius:8px;background:rgba(255,255,255,.85);color:#555}
+.tile .bar{display:flex;gap:4px;padding:6px;flex-wrap:wrap}
+.ib{height:32px;min-width:32px;padding:0 9px;border-radius:8px;background:#fff;font-size:12px;font-weight:500;display:inline-flex;align-items:center;gap:5px}
+.ib:hover{background:var(--grey2)}
+.ib.on{background:var(--ink);color:#fff}
+.ib.del{margin-left:auto;color:var(--bad)}
+.tile.text{grid-column:span 2}
+.tile.text textarea{border:0;border-radius:0;background:#fff;min-height:110px;font-size:15px}
+@media(max-width:520px){.tile.text{grid-column:span 1}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile.embed .th{display:grid;place-items:center;color:#fff;font-weight:600;background:linear-gradient(135deg,#1b1c20,#3a3b40)}
+.tile.pending .th::after{content:"New";position:absolute;right:8px;bottom:8px;background:var(--blue);color:#fff;font-size:11px;padding:3px 8px;border-radius:6px}
+
+.sec{background:#fff;border-radius:20px;padding:clamp(16px,2.6vw,28px);margin-bottom:22px}
+.sec p.hint{margin:-6px 6px 14px;color:var(--mute);font-size:14px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.slot{background:#F3F4F6;border-radius:14px;overflow:hidden}
+.slot .th{aspect-ratio:16/10;background:#111;position:relative}
+.slot .th img,.slot .th video{width:100%;height:100%;object-fit:cover;display:block}
+.slot .lb{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-weight:500}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:28px 150px minmax(0,1fr) auto;gap:14px;align-items:start;background:#F3F4F6;border-radius:14px;padding:10px}
+.row .th{aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#111;cursor:pointer;position:relative}
+.row .th img,.row .th video{width:100%;height:100%;object-fit:cover;display:block}
+.row .th::after{content:"Change";position:absolute;inset:auto 6px 6px auto;background:rgba(255,255,255,.9);color:#000;font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px}
+.row .fs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.row .fs .full{grid-column:1/-1}
+.row input,.row select,.row textarea{height:38px;font-size:14px}
+.row textarea{height:60px;min-height:60px}
+@media(max-width:760px){.row{grid-template-columns:24px 1fr}.row .fs,.row>.ib{grid-column:2}.row .fs{grid-template-columns:1fr}}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(1,2,5,.55);display:grid;place-items:center;padding:16px}
+.modal .card{width:min(1100px,100%);max-height:90vh;display:flex;flex-direction:column;padding:20px}
+.modal .mh{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.modal .mh h3{margin:0;font-size:18px;font-weight:600;flex:1}
+.modal .mh select{width:auto;min-width:220px}
+.modal .pg{flex:1 1 auto;min-height:0;align-content:start;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;padding:2px}
+.pick{position:relative;display:block;width:100%;padding:0;padding-top:75%;border-radius:10px;overflow:hidden;background:#111;outline:3px solid transparent;outline-offset:-3px}
+.pick:hover{outline-color:var(--blue)}
+.pick img,.pick video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pick span{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.6);color:#fff;font-size:10px;padding:2px 6px;border-radius:5px}
+
+/* publish bar */
+.pub{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:40;background:var(--ink);color:#fff;border-radius:18px;padding:10px 10px 10px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);width:max-content;max-width:calc(100vw - 24px)}
+.pub .btn{background:#fff;color:var(--ink)}
+.pub .btn.ghost{background:transparent;color:#B0B1B6}
+.pub .msg{font-size:14px}
+.toast{position:fixed;right:18px;top:80px;z-index:70;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4);font-size:14px;max-width:360px}
+.empty{color:var(--mute);text-align:center;padding:40px 10px}
+</style>
+</head>
+<body>
+
+<!-- Connect screen -->
+<section class="connect hide" id="connect">
+  <div class="card">
+    <span class="script">Davix</span>
+    <h1>Dashboard</h1>
+    <p style="color:var(--mute);margin:0">Change, reorder, add and delete everything on the site. One-time setup, about a minute.</p>
+    <ol class="steps">
+      <li><div><b>Open GitHub and create your key</b><p>The page opens ready to go. Set <b>Expiration</b> to <b>No expiration</b>, scroll down and press <b>Generate token</b>.</p>
+        <a class="btn dark" id="mkToken" href="#" target="_blank" rel="noopener">Create key on GitHub ↗</a></div></li>
+      <li><div><b>Copy the key and paste it here</b><p>It starts with <code>ghp_</code>. It stays saved on this device only.</p>
+        <input type="password" id="tokIn" placeholder="ghp_…" autocomplete="off" spellcheck="false"></div></li>
+      <li><div><b>Connect</b><p>You won't need to do this again on this device.</p>
+        <button class="btn dark" id="connBtn">Connect</button><div class="err" id="connErr"></div></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- App -->
+<div id="app" class="hide">
+  <header class="top"><div class="in">
+    <span class="brand">DAVIX DASHBOARD</span>
+    <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="projects">Projects</button><button role="tab" aria-selected="false" data-tab="home">Home page</button></div>
+    <span class="sp"></span>
+    <span class="status"><span class="dot" id="liveDot"></span><span id="liveTxt">Loading…</span></span>
+    <a class="btn sm" id="viewSite" href="./" target="_blank" rel="noopener">View site ↗</a>
+    <button class="btn sm" id="logout" title="Disconnect this device">Log out</button>
+  </div></header>
+
+  <main class="wrap">
+    <!-- Projects tab -->
+    <section id="tab-projects">
+      <div class="cols">
+        <aside class="plist">
+          <h2>Projects <button class="btn sm dark" id="newProj">+ New</button></h2>
+          <div id="plist"></div>
+        </aside>
+        <section class="editor" id="editor"></section>
+      </div>
+    </section>
+
+    <!-- Home tab -->
+    <section id="tab-home" class="hide"></section>
+  </main>
+
+  <div class="pub hide" id="pub"><span class="msg" id="pubMsg">Unsaved changes</span><button class="btn ghost sm" id="discard">Discard</button><button class="btn" id="publish">Publish</button></div>
+</div>
+
+<div class="modal hide" id="modal"><div class="card">
+  <div class="mh"><h3 id="mTitle">Choose media</h3><select id="mFilter"></select><label class="btn sm">Upload new<input type="file" id="mUpload" accept="image/*,video/mp4,video/webm,video/quicktime" hidden></label><button class="btn sm" id="mClose">Close</button></div>
+  <div class="pg" id="mGrid"></div>
+</div></div>
+<div class="toast hide" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
+<script>
+{
+const OWNER = 'rani43435', REPO = 'davix-digital', BRANCH = 'main';
+const CATS = [['cars','Cars'],['watches','Watches'],['3d','3D'],['fragrance','Fragrance'],['laptops','Laptops']];
+const CATN = Object.fromEntries(CATS);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const isVid = src => /\.(mp4|webm|mov)$/i.test(src || '');
+const slugify = s => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'item';
+const GRIP = '<svg viewBox="0 0 16 16"><circle cx="5" cy="4" r="1.4"/><circle cx="11" cy="4" r="1.4"/><circle cx="5" cy="8" r="1.4"/><circle cx="11" cy="8" r="1.4"/><circle cx="5" cy="12" r="1.4"/><circle cx="11" cy="12" r="1.4"/></svg>';
+
+let token = null; try { token = localStorage.getItem('dvx_token'); } catch (e) {}
+let P = [], S = {}, cur = 0, dirty = false;
+const pending = new Map();   // path -> {blob, url}
+
+function toast(t, ms = 3200) { const el = $('#toast'); el.textContent = t; el.classList.remove('hide'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.add('hide'), ms); }
+const url = p => (pending.get(p) || {}).url || p;
+
+async function api(path, opt = {}) {
+  const r = await fetch('https://api.github.com' + path, {...opt, headers: {Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opt.headers || {})}});
+  if (!r.ok) { let m = r.status + ''; try { m = (await r.json()).message || m; } catch (e) {} throw new Error(m); }
+  return r.status === 204 ? null : r.json();
+}
+async function rawFile(path) {
+  const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}&t=${Date.now()}`, {headers: {Authorization: 'Bearer ' + token, Accept: 'application/vnd.github.raw+json'}});
+  if (!r.ok) throw new Error('Could not read ' + path);
+  return r.text();
+}
+
+/* ---------- connect ---------- */
+$('#mkToken').href = 'https://github.com/settings/tokens/new?scopes=public_repo&description=' + encodeURIComponent('Davix Dashboard');
+async function connect(t) {
+  token = t.trim();
+  const repo = await api(`/repos/${OWNER}/${REPO}`);
+  if (!repo.permissions || !repo.permissions.push) throw new Error('This GitHub account has no write access to the site yet. Ask Rani to add you as a collaborator, accept the invite, then try again.');
+  try { localStorage.setItem('dvx_token', token); } catch (e) {}
+}
+$('#connBtn').addEventListener('click', async () => {
+  const b = $('#connBtn'); b.disabled = true; $('#connErr').textContent = '';
+  try { await connect($('#tokIn').value); await start(); }
+  catch (e) { $('#connErr').textContent = /Bad credentials/i.test(e.message) ? 'That key does not work. Copy it again from GitHub.' : e.message; }
+  b.disabled = false;
+});
+$('#tokIn').addEventListener('keydown', e => { if (e.key === 'Enter') $('#connBtn').click(); });
+$('#logout').addEventListener('click', () => { if (dirty && !confirm('You have unpublished changes. Log out anyway?')) return; try { localStorage.removeItem('dvx_token'); } catch (e) {} location.reload(); });
+
+async function start() {
+  $('#connect').classList.add('hide'); $('#app').classList.remove('hide');
+  setLive('work', 'Loading…');
+  [P, S] = await Promise.all([rawFile('projects.json').then(JSON.parse), rawFile('site.json').then(JSON.parse)]);
+  renderList(); renderEditor(); renderHome(); setLive('ok', 'Site is live'); watchDeploy();
+}
+
+/* ---------- dirty / publish bar ---------- */
+function touch() { dirty = true; $('#pub').classList.remove('hide'); const n = pending.size; $('#pubMsg').textContent = 'Unsaved changes' + (n ? ` · ${n} new file${n > 1 ? 's' : ''}` : ''); }
+addEventListener('beforeunload', e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+$('#discard').addEventListener('click', async () => { if (!confirm('Throw away all changes since the last publish?')) return; dirty = false; pending.clear(); $('#pub').classList.add('hide'); await start(); });
+
+function setLive(kind, txt) { const d = $('#liveDot'); d.className = 'dot ' + (kind || ''); $('#liveTxt').textContent = txt; }
+
+/* ---------- media helpers ---------- */
+const loadImg = src => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
+const loadVid = src => new Promise((res, rej) => { const v = document.createElement('video'); v.muted = true; v.preload = 'auto'; v.playsInline = true; v.onloadeddata = () => res(v); v.onerror = () => rej(new Error('This video format cannot be read. Export it as MP4 (H.264).')); v.src = src; });
+const toBlob = (c, type, q) => new Promise(r => c.toBlob(r, type, q));
+const blobB64 = b => new Promise(r => { const f = new FileReader(); f.onload = () => r(String(f.result).split(',')[1]); f.readAsDataURL(b); });
+
+async function processFile(file, dir) {
+  const base = `${dir}/${Date.now().toString(36)}-${slugify(file.name.replace(/\.[^.]+$/, '')).slice(0, 40)}`;
+  if (file.type.startsWith('image/')) {
+    const src = URL.createObjectURL(file); const img = await loadImg(src);
+    if (file.type === 'image/gif') { const p = base + '.gif'; pending.set(p, {blob: file, url: src}); return {t: 'img', src: p, w: img.naturalWidth, h: img.naturalHeight}; }
+    const k = Math.min(1, 1920 / img.naturalWidth), c = document.createElement('canvas');
+    c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    const b = await toBlob(c, 'image/webp', .86); const p = base + '.webp';
+    pending.set(p, {blob: b, url: URL.createObjectURL(b)});
+    return {t: 'img', src: p, w: c.width, h: c.height};
+  }
+  if (file.type.startsWith('video/') || /\.(mp4|webm|mov)$/i.test(file.name)) {
+    if (file.size > 95e6) throw new Error(`"${file.name}" is ${(file.size / 1e6).toFixed(0)} MB. Videos must be under 95 MB. Export a smaller MP4 (1080p or 720p).`);
+    const src = URL.createObjectURL(file); const v = await loadVid(src);
+    await new Promise(r => { v.onseeked = r; v.currentTime = Math.min(1, (v.duration || 2) / 3); });
+    const k = Math.min(1, 960 / v.videoWidth), c = document.createElement('canvas');
+    c.width = Math.round(v.videoWidth * k); c.height = Math.round(v.videoHeight * k);
+    c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+    const pb = await toBlob(c, 'image/jpeg', .85);
+    const ext = (file.name.match(/\.(mp4|webm|mov)$/i) || ['', 'mp4'])[1].toLowerCase();
+    const p = `${base}.${ext}`, pp = base + '.jpg';
+    pending.set(p, {blob: file, url: src}); pending.set(pp, {blob: pb, url: URL.createObjectURL(pb)});
+    const long = (v.duration || 0) > 12;
+    return {t: long ? 'video' : 'loop', src: p, poster: pp, w: v.videoWidth, h: v.videoHeight, d: Math.round((v.duration || 0) * 10) / 10, audio: long};
+  }
+  throw new Error(`"${file.name}" is not a photo or video.`);
+}
+async function uploadFiles(files, dir) {
+  const out = [];
+  for (const f of files) {
+    try { toast(`Preparing ${f.name}…`, 60000); out.push(await processFile(f, dir)); }
+    catch (e) { alert(e.message); }
+  }
+  $('#toast').classList.add('hide');
+  if (out.length) touch();
+  return out;
+}
+function thumb(m) {
+  if (!m) return '<img alt="">';
+  if (m.poster) return `<img src="${esc(url(m.poster))}" alt="" loading="lazy">`;
+  if (isVid(m.src)) return `<video src="${esc(url(m.src))}" muted preload="metadata"></video>`;
+  return `<img src="${esc(url(m.src))}" alt="" loading="lazy">`;
+}
+
+/* ---------- project list ---------- */
+function renderList() {
+  $('#plist').innerHTML = P.map((p, i) => `<div class="prow ${i === cur ? 'on' : ''}" data-i="${i}"><span class="grip" title="Drag to reorder">${GRIP}</span><img src="${esc(url(p.cover || ''))}" alt=""><span><b>${esc(p.title)}</b><small>${esc(CATN[p.cat] || p.cat)} · ${p.items.filter(x => x.t !== 'text').length} items</small></span></div>`).join('') || '<div class="empty">No projects yet.</div>';
+}
+$('#plist').addEventListener('click', e => { const r = e.target.closest('.prow'); if (!r || e.target.closest('.grip')) return; cur = +r.dataset.i; renderList(); renderEditor(); if (innerWidth < 900) $('#editor').scrollIntoView({behavior: 'smooth'}); });
+Sortable.create($('#plist'), {handle: '.grip', animation: 160, onEnd: e => { if (e.oldIndex === e.newIndex) return; const [m] = P.splice(e.oldIndex, 1); P.splice(e.newIndex, 0, m); cur = e.newIndex; renderList(); touch(); }});
+$('#newProj').addEventListener('click', () => {
+  const title = prompt('Project name?'); if (!title || !title.trim()) return;
+  let slug = slugify(title), n = 2; while (P.some(p => p.slug === slug)) slug = slugify(title) + '-' + n++;
+  P.unshift({slug, title: title.trim(), tags: '3D Art · CGI', cat: 'cars', cover: '', items: []});
+  cur = 0; renderList(); renderEditor(); touch(); toast('Project created. Add photos and videos below.');
+});
+
+/* ---------- project editor ---------- */
+function renderEditor() {
+  const p = P[cur]; const ed = $('#editor');
+  if (!p) { ed.innerHTML = '<div class="empty">Choose a project on the left.</div>'; return; }
+  ed.innerHTML = `
+    <div class="ehead"><div class="grow"><label class="f">Project name</label><input type="text" id="pTitle" value="${esc(p.title)}"></div>
+      <a class="btn sm" href="projects/${esc(p.slug)}.html" target="_blank" rel="noopener">Open page ↗</a>
+      <button class="btn sm red" id="pDel">Delete project</button></div>
+    <div class="meta3"><div><label class="f">Category</label><select id="pCat">${CATS.map(([k, v]) => `<option value="${k}" ${k === p.cat ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
+      <div><label class="f">Tags (shown under the title)</label><input type="text" id="pTags" value="${esc(p.tags)}"></div></div>
+    <div class="addbar"><label class="btn dark">+ Add photos / videos<input type="file" id="pUp" multiple accept="image/*,video/mp4,video/webm,video/quicktime" hidden></label>
+      <button class="btn" id="addText">+ Add text</button><button class="btn" id="addFilm">+ Add YouTube / Vimeo film</button></div>
+    <div class="drop" id="drop">Drop photos and videos here · drag the ⠿ handle to change the order · ★ = cover picture</div>
+    <div class="grid" id="items"></div>`;
+  $('#pTitle').addEventListener('input', e => { p.title = e.target.value; touch(); renderListDebounced(); });
+  $('#pCat').addEventListener('change', e => { p.cat = e.target.value; renderList(); touch(); });
+  $('#pTags').addEventListener('input', e => { p.tags = e.target.value; touch(); });
+  $('#pDel').addEventListener('click', () => {
+    if (!confirm(`Delete "${p.title}" from the site?`)) return;
+    P.splice(cur, 1);
+    (S.highlights || []).forEach(h => { if (h.slug === p.slug) h.slug = ''; });
+    ['films', 'stills'].forEach(k => { if (S.compare) S.compare[k] = S.compare[k].filter(c => c.slug !== p.slug); });
+    cur = Math.max(0, cur - 1); renderList(); renderEditor(); renderHome(); touch();
+  });
+  $('#pUp').addEventListener('change', async e => { const items = await uploadFiles([...e.target.files], 'media/' + p.slug); addItems(p, items); e.target.value = ''; });
+  const dz = $('#drop');
+  ['dragenter', 'dragover'].forEach(t => dz.addEventListener(t, e => { e.preventDefault(); dz.classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(t => dz.addEventListener(t, e => { e.preventDefault(); dz.classList.remove('over'); }));
+  dz.addEventListener('drop', async e => { const items = await uploadFiles([...e.dataTransfer.files], 'media/' + p.slug); addItems(p, items); });
+  $('#addText').addEventListener('click', () => { p.items.push({t: 'text', v: ''}); renderItems(); touch(); setTimeout(() => { const t = $$('#items textarea').pop(); if (t) t.focus(); }, 50); });
+  $('#addFilm').addEventListener('click', () => {
+    const u = prompt('Paste the YouTube or Vimeo link'); if (!u) return;
+    let m = u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{6,})/);
+    if (m) p.items.push({t: 'yt', id: m[1]});
+    else if ((m = u.match(/vimeo\.com\/(?:video\/)?(\d+)/))) p.items.push({t: 'vimeo', id: m[1]});
+    else return alert('That link is not a YouTube or Vimeo video.');
+    renderItems(); renderList(); touch();
+  });
+  renderItems();
+}
+let rlT; const renderListDebounced = () => { clearTimeout(rlT); rlT = setTimeout(renderList, 250); };
+function addItems(p, items) { if (!items.length) return; p.items.push(...items); if (!p.cover) { const f = items.find(x => x.t === 'img') || items[0]; p.cover = f.poster || f.src; } renderItems(); renderList(); toast(`${items.length} added. Press Publish when you're done.`); }
+
+function renderItems() {
+  const p = P[cur], box = $('#items');
+  box.innerHTML = p.items.map((it, i) => {
+    if (it.t === 'text') return `<div class="tile text" data-i="${i}"><span class="grip" title="Drag">${GRIP}</span><textarea data-i="${i}" placeholder="Write a caption, a heading or a paragraph…" style="padding-top:36px">${esc(it.v)}</textarea><div class="bar"><span class="ib">Text</span><button class="ib del" data-act="del" data-i="${i}">Delete</button></div></div>`;
+    if (it.t === 'yt' || it.t === 'vimeo') return `<div class="tile embed" data-i="${i}"><div class="th"><span class="grip">${GRIP}</span>${it.t === 'yt' ? 'YouTube' : 'Vimeo'} film<span class="badge">Full film</span></div><div class="bar"><a class="ib" href="${it.t === 'yt' ? 'https://youtu.be/' + esc(it.id) : 'https://vimeo.com/' + esc(it.id)}" target="_blank" rel="noopener">Open ↗</a><button class="ib del" data-act="del" data-i="${i}">Delete</button></div></div>`;
+    const isCover = p.cover && (p.cover === it.src || p.cover === it.poster);
+    const kind = it.t === 'img' ? 'Photo' : it.t === 'loop' ? 'Loop' : 'Video';
+    const films = it.t !== 'img' ? `<button class="ib ${it.films === false ? '' : 'on'}" data-act="films" data-i="${i}" title="Show on the Films page">Films</button>` : '';
+    const snd = it.t !== 'img' ? `<button class="ib ${it.audio ? 'on' : ''}" data-act="audio" data-i="${i}" title="Show a 'Play with sound' button">Sound</button>` : '';
+    return `<div class="tile ${pending.has(it.src) ? 'pending' : ''}" data-i="${i}"><div class="th">${thumb(it)}<span class="badge">${kind}</span>${isCover ? '<span class="star">★ Cover</span>' : ''}<span class="grip" title="Drag">${GRIP}</span></div>
+      <div class="bar"><button class="ib ${isCover ? 'on' : ''}" data-act="cover" data-i="${i}" title="Use as cover picture">★</button>${films}${snd}<button class="ib del" data-act="del" data-i="${i}" title="Delete">✕</button></div></div>`;
+  }).join('') || '<div class="empty" style="grid-column:1/-1">No photos or videos yet. Add some above.</div>';
+}
+document.addEventListener('input', e => { const t = e.target.closest('#items textarea'); if (t) { P[cur].items[+t.dataset.i].v = t.value; touch(); } });
+document.addEventListener('click', e => {
+  const b = e.target.closest('#items [data-act]'); if (!b) return;
+  const p = P[cur], i = +b.dataset.i, it = p.items[i];
+  if (b.dataset.act === 'del') { if (it.t !== 'text' && !confirm('Delete this from the project?')) return; p.items.splice(i, 1); if (p.cover && (p.cover === it.src || p.cover === it.poster)) { const f = p.items.find(x => x.t === 'img' || x.poster); p.cover = f ? (f.poster || f.src) : ''; } }
+  if (b.dataset.act === 'cover') p.cover = it.poster || it.src;
+  if (b.dataset.act === 'films') it.films = it.films === false ? true : false;
+  if (b.dataset.act === 'audio') it.audio = !it.audio;
+  renderItems(); renderList(); touch();
+});
+new MutationObserver(() => { const box = $('#items'); if (box && !box._s) { box._s = Sortable.create(box, {handle: '.grip', animation: 160, onEnd: ev => { if (ev.oldIndex === ev.newIndex) return; const it = P[cur].items; const [m] = it.splice(ev.oldIndex, 1); it.splice(ev.newIndex, 0, m); renderItems(); touch(); }}); } }).observe($('#editor'), {childList: true});
+
+/* ---------- tabs ---------- */
+$$('.tabs button').forEach(b => b.addEventListener('click', () => {
+  $$('.tabs button').forEach(x => x.setAttribute('aria-selected', String(x === b)));
+  $('#tab-projects').classList.toggle('hide', b.dataset.tab !== 'projects');
+  $('#tab-home').classList.toggle('hide', b.dataset.tab !== 'home');
+  if (b.dataset.tab === 'home') renderHome();
+}));
+
+/* ---------- media picker ---------- */
+let pickCb = null;
+function allMedia() {
+  const out = [];
+  P.forEach(p => p.items.forEach(it => { if (it.src) out.push({slug: p.slug, title: p.title, m: it}); }));
+  (S._uploads || []).forEach(m => out.push({slug: '_home', title: 'Uploaded here', m}));
+  return out;
+}
+function openPicker(title, cb, want) {
+  pickCb = cb; $('#mTitle').textContent = title; $('#modal').classList.remove('hide');
+  $('#mFilter').innerHTML = '<option value="">All projects</option>' + P.map(p => `<option value="${esc(p.slug)}">${esc(p.title)}</option>`).join('') + '<option value="_home">Uploaded here</option>';
+  $('#mFilter').value = ''; $('#mFilter').dataset.want = want || ''; drawPicker();
+}
+function drawPicker() {
+  const f = $('#mFilter').value, want = $('#mFilter').dataset.want;
+  const L = allMedia().filter(x => (!f || x.slug === f) && (!want || (want === 'video' ? isVid(x.m.src) : !isVid(x.m.src))));
+  $('#mGrid').innerHTML = L.map((x, i) => `<button class="pick" data-k="${i}" title="${esc(x.title)}">${thumb(x.m)}<span>${isVid(x.m.src) ? 'Video' : 'Photo'}</span></button>`).join('') || '<div class="empty" style="grid-column:1/-1">Nothing here yet. Upload something.</div>';
+  $('#mGrid')._L = L;
+}
+$('#mFilter').addEventListener('change', drawPicker);
+$('#mGrid').addEventListener('click', e => { const b = e.target.closest('.pick'); if (!b) return; const x = $('#mGrid')._L[+b.dataset.k]; const m = {src: x.m.src}; if (x.m.poster) m.poster = x.m.poster; closePicker(); pickCb && pickCb(m, x); });
+$('#mUpload').addEventListener('change', async e => { const items = await uploadFiles([...e.target.files], 'media/home'); e.target.value = ''; if (!items.length) return; S._uploads = (S._uploads || []).concat(items); const it = items[0]; const m = {src: it.src}; if (it.poster) m.poster = it.poster; closePicker(); pickCb && pickCb(m, {m: it}); });
+const closePicker = () => $('#modal').classList.add('hide');
+$('#mClose').addEventListener('click', closePicker);
+$('#modal').addEventListener('click', e => { if (e.target.id === 'modal') closePicker(); });
+addEventListener('keydown', e => { if (e.key === 'Escape') closePicker(); });
+
+/* ---------- home editor ---------- */
+const SLOTS = [
+  ['hero', 'Top background video', 'video'], ['story_big', 'Intro · big'], ['story_tall', 'Intro · tall'], ['story_low', 'Intro · bottom'],
+  ['package', '"Commission a film" card'], ['film', 'Wide film'], ['lead', 'Dark section header'], ['split', '"Hard-surface" picture'],
+  ['hold', '"Hold to play" video', 'video'], ['wide', 'Instagram banner'], ['duo1', 'Bottom card · left'], ['duo2', 'Bottom card · right']];
+const projOpts = sel => '<option value="">(no project)</option>' + P.map(p => `<option value="${esc(p.slug)}" ${p.slug === sel ? 'selected' : ''}>${esc(p.title)}</option>`).join('');
+function renderHome() {
+  const H = $('#tab-home');
+  const filmOpts = (slug, sel) => { const p = P.find(x => x.slug === slug); const vids = p ? p.items.filter(x => x.t === 'video') : []; return '<option value="">No sound film</option>' + vids.map((v, i) => `<option value="${esc(v.src)}" ${v.src === sel ? 'selected' : ''}>Video ${i + 1} (${v.d || '?'} s)</option>`).join(''); };
+  H.innerHTML = `
+  <div class="sec"><h2>Pictures and videos on the home page</h2><p class="hint">Press a picture to change it. You can pick anything from your projects or upload something new.</p>
+    <div class="slots">${SLOTS.map(([k, l]) => `<div class="slot"><div class="th">${thumb(S[k])}</div><div class="lb"><span>${l}</span><button class="btn sm" data-slot="${k}">Change</button></div></div>`).join('')}</div></div>
+
+  <div class="sec"><h2>Highlights slider <button class="btn sm dark" id="hlAdd">+ Add</button></h2><p class="hint">Big cards that slide sideways. Drag ⠿ to reorder.</p>
+    <div class="rows" id="hlRows">${(S.highlights || []).map((h, i) => `<div class="row" data-i="${i}"><span class="grip">${GRIP}</span><div class="th" data-hl="${i}">${thumb(h.media)}</div>
+      <div class="fs"><input type="text" data-k="title" data-i="${i}" value="${esc(h.title)}" placeholder="Title"><select data-k="slug" data-i="${i}">${projOpts(h.slug)}</select>
+      <textarea class="full" data-k="text" data-i="${i}" placeholder="Short text">${esc(h.text)}</textarea><select class="full" data-k="film" data-i="${i}">${filmOpts(h.slug, h.film)}</select></div>
+      <button class="ib del" data-hldel="${i}">Delete</button></div>`).join('')}</div></div>
+
+  <div class="sec"><h2>"Built for premium brands" cards</h2><p class="hint">Four cards, each opens a category.</p>
+    <div class="rows">${(S.quad || []).map((q, i) => `<div class="row" style="grid-template-columns:150px minmax(0,1fr)"><div class="th" data-quad="${i}">${thumb(q.media)}</div>
+      <div class="fs"><input type="text" data-q="title" data-i="${i}" value="${esc(q.title)}"><select data-q="cat" data-i="${i}">${CATS.map(([k, v]) => `<option value="${k}" ${k === q.cat ? 'selected' : ''}>${v}</option>`).join('')}</select></div></div>`).join('')}</div></div>
+
+  ${['films', 'stills'].map(kind => `<div class="sec"><h2>Compare · ${kind === 'films' ? 'Films' : 'CGI stills'} <button class="btn sm dark" data-cadd="${kind}">+ Add</button></h2><p class="hint">Cards in "Which Davix film is right for you?". Drag ⠿ to reorder.</p>
+    <div class="rows" data-crows="${kind}">${((S.compare || {})[kind] || []).map((c, i) => `<div class="row" data-i="${i}"><span class="grip">${GRIP}</span><div class="th" data-cmp="${kind}:${i}">${thumb(c.media)}</div>
+      <div class="fs"><input type="text" data-c="title" data-kind="${kind}" data-i="${i}" value="${esc(c.title)}" placeholder="Title"><input type="text" data-c="sub" data-kind="${kind}" data-i="${i}" value="${esc(c.sub)}" placeholder="Subtitle">
+      <select class="full" data-c="slug" data-kind="${kind}" data-i="${i}">${projOpts(c.slug)}</select></div>
+      <button class="ib del" data-cdel="${kind}:${i}">Delete</button></div>`).join('')}</div></div>`).join('')}
+
+  <div class="sec"><h2>Dark section cards</h2><p class="hint">The three pictures inside the tabs ("Modelling and CAD", "Light and render", "Motion and post").</p>
+    <div class="slots">${(S.pipeline || []).map((m, i) => `<div class="slot"><div class="th">${thumb(m)}</div><div class="lb"><span>${['Modelling and CAD', 'Light and render', 'Motion and post'][i]}</span><button class="btn sm" data-pipe="${i}">Change</button></div></div>`).join('')}</div></div>`;
+
+  Sortable.create($('#hlRows'), {handle: '.grip', animation: 160, onEnd: e => { if (e.oldIndex === e.newIndex) return; const [m] = S.highlights.splice(e.oldIndex, 1); S.highlights.splice(e.newIndex, 0, m); renderHome(); touch(); }});
+  $$('[data-crows]').forEach(el => Sortable.create(el, {handle: '.grip', animation: 160, onEnd: e => { if (e.oldIndex === e.newIndex) return; const L = S.compare[el.dataset.crows]; const [m] = L.splice(e.oldIndex, 1); L.splice(e.newIndex, 0, m); renderHome(); touch(); }}));
+}
+const tabHome = $('#tab-home');
+tabHome.addEventListener('click', e => {
+  let b;
+  if ((b = e.target.closest('[data-slot]'))) { const k = b.dataset.slot, s = SLOTS.find(x => x[0] === k); openPicker('Choose: ' + s[1], m => { S[k] = m; renderHome(); touch(); }, s[2]); }
+  else if ((b = e.target.closest('[data-pipe]'))) { const i = +b.dataset.pipe; openPicker('Choose a picture', m => { S.pipeline[i] = m; renderHome(); touch(); }); }
+  else if ((b = e.target.closest('[data-hl]'))) { const i = +b.dataset.hl; openPicker('Choose the slider video or picture', (m, x) => { S.highlights[i].media = m; if (x && x.slug && x.slug !== '_home' && !S.highlights[i].slug) S.highlights[i].slug = x.slug; renderHome(); touch(); }); }
+  else if ((b = e.target.closest('[data-quad]'))) { const i = +b.dataset.quad; openPicker('Choose a picture', m => { S.quad[i].media = m; renderHome(); touch(); }); }
+  else if ((b = e.target.closest('[data-cmp]'))) { const [k, i] = b.dataset.cmp.split(':'); openPicker('Choose a picture or video', m => { S.compare[k][+i].media = m; renderHome(); touch(); }); }
+  else if ((b = e.target.closest('[data-hldel]'))) { if (!confirm('Remove this slide?')) return; S.highlights.splice(+b.dataset.hldel, 1); renderHome(); touch(); }
+  else if ((b = e.target.closest('[data-cdel]'))) { const [k, i] = b.dataset.cdel.split(':'); S.compare[k].splice(+i, 1); renderHome(); touch(); }
+  else if (e.target.closest('#hlAdd')) openPicker('Choose the slider video or picture', (m, x) => { const p = P.find(q => q.slug === (x && x.slug)); S.highlights.push({media: m, film: '', title: p ? p.title + '.' : 'New slide.', text: '', slug: p ? p.slug : ''}); renderHome(); touch(); });
+  else if ((b = e.target.closest('[data-cadd]'))) { const k = b.dataset.cadd; openPicker('Choose a picture or video', (m, x) => { const p = P.find(q => q.slug === (x && x.slug)) || P[0]; S.compare[k].push({slug: p.slug, media: m, title: p.title, sub: k === 'films' ? 'CGI animation' : 'CGI stills'}); renderHome(); touch(); }); }
+});
+tabHome.addEventListener('input', e => {
+  const t = e.target, i = +t.dataset.i;
+  if (t.dataset.k) { S.highlights[i][t.dataset.k] = t.value; if (t.dataset.k === 'slug') renderHome(); touch(); }
+  else if (t.dataset.q) { S.quad[i][t.dataset.q] = t.value; touch(); }
+  else if (t.dataset.c) { S.compare[t.dataset.kind][i][t.dataset.c] = t.value; touch(); }
+});
+
+/* ---------- publish ---------- */
+$('#publish').addEventListener('click', async () => {
+  const b = $('#publish'); b.disabled = true; $('#discard').disabled = true;
+  try {
+    const say = t => { $('#pubMsg').textContent = t; };
+    const ref = await api(`/repos/${OWNER}/${REPO}/git/ref/heads/${BRANCH}`);
+    const head = await api(`/repos/${OWNER}/${REPO}/git/commits/${ref.object.sha}`);
+    // only upload files still in use
+    const used = new Set(JSON.stringify([P, S]).match(/media\/[^"]+/g) || []);
+    const files = [...pending.entries()].filter(([p]) => used.has(p));
+    const tree = [];
+    let n = 0;
+    for (const [path, f] of files) {
+      say(`Uploading ${++n} of ${files.length}…`);
+      const blob = await api(`/repos/${OWNER}/${REPO}/git/blobs`, {method: 'POST', body: JSON.stringify({content: await blobB64(f.blob), encoding: 'base64'})});
+      tree.push({path, mode: '100644', type: 'blob', sha: blob.sha});
+    }
+    say('Saving…');
+    const S2 = {...S}; delete S2._uploads;
+    tree.push({path: 'projects.json', mode: '100644', type: 'blob', content: JSON.stringify(P, null, 1) + '\n'});
+    tree.push({path: 'site.json', mode: '100644', type: 'blob', content: JSON.stringify(S2, null, 1) + '\n'});
+    const t = await api(`/repos/${OWNER}/${REPO}/git/trees`, {method: 'POST', body: JSON.stringify({base_tree: head.tree.sha, tree})});
+    const c = await api(`/repos/${OWNER}/${REPO}/git/commits`, {method: 'POST', body: JSON.stringify({message: 'Update from dashboard', tree: t.sha, parents: [ref.object.sha]})});
+    await api(`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`, {method: 'PATCH', body: JSON.stringify({sha: c.sha})});
+    pending.clear(); S._uploads && (S._uploads = []); dirty = false; $('#pub').classList.add('hide');
+    toast('Published! The site updates in about a minute.', 5000);
+    watchDeploy(c.sha);
+  } catch (e) { alert('Publishing failed: ' + e.message + '\nYour changes are still here. Try again.'); $('#pubMsg').textContent = 'Unsaved changes'; }
+  b.disabled = false; $('#discard').disabled = false;
+});
+
+let wT;
+async function watchDeploy(sha) {
+  clearTimeout(wT);
+  try {
+    const r = await api(`/repos/${OWNER}/${REPO}/actions/runs?per_page=1&branch=${BRANCH}` + (sha ? `&head_sha=${sha}` : ''));
+    const run = r.workflow_runs && r.workflow_runs[0];
+    if (!run) { if (sha) { setLive('work', 'Updating the site…'); wT = setTimeout(() => watchDeploy(sha), 4000); } return; }
+    if (run.status !== 'completed') { setLive('work', 'Updating the site…'); wT = setTimeout(() => watchDeploy(sha), 5000); return; }
+    if (run.conclusion === 'success') setLive('ok', sha ? 'Live · just updated' : 'Site is live');
+    else setLive('bad', 'Last update failed. Tell Rani.');
+  } catch (e) { setLive('', 'Site status unknown'); }
+}
+
+if (token) start().catch(e => { $('#app').classList.add('hide'); $('#connect').classList.remove('hide'); $('#connErr').textContent = /Bad credentials/i.test(e.message) ? 'Your key expired or was removed. Make a new one.' : e.message; });
+else $('#connect').classList.remove('hide');
+}
+</script>
+</body>
+</html>
