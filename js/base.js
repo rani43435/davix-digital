@@ -13,7 +13,7 @@ if (drawer) {
 
 const vidObs = new IntersectionObserver(es => es.forEach(e => {
   const v = e.target;
-  if (e.isIntersecting && !reduce && !v.dataset.paused) v.play().catch(() => {}); else v.pause();
+  if (e.isIntersecting && !v.dataset.paused) v.play().catch(() => {}); else v.pause();
 }), {threshold: .2});
 window.watchVideos = () => $$('video[data-auto]').forEach(v => { if (!v.dataset.obs) { v.dataset.obs = 1; v.muted = true; vidObs.observe(v); } });
 watchVideos();

@@ -410,7 +410,7 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let cat = 'all', list = ITEMS;
 const SND = '<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
 const MUTE = '<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.6 3 2.7-2.7-1.4-1.4L15.2 10.6 12.5 7.9l-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z"/></svg>';
-const tileObs = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !reduce) v.play().catch(()=>{}); else v.pause(); }), {threshold: 0});
+const tileObs = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) v.play().catch(()=>{}); else v.pause(); }), {threshold: 0});
 function build() {
   list = cat === 'all' ? ITEMS : ITEMS.filter(i => i.cat === cat);
   $('#fcount').textContent = list.length + ' films and loops' + (cat === 'all' ? '' : ' in ' + NAMES[cat]);
@@ -423,7 +423,6 @@ function build() {
     const tiles = c.map(i => { const it = list[i]; return `<div class="tile" data-i="${i}" style="aspect-ratio:${it.w}/${it.h}"><video src="${it.src}" poster="${it.poster}" muted loop playsinline preload="none"></video>${it.audio ? `<span class="snd">${SND}</span>` : ''}<div class="tt">${it.title.replace(/[&<>"]/g, '')}</div></div>`; }).join('');
     return `<div class="col"><div class="track" style="--d:${60 + ci * 9 + c.length * 2}s">${tiles}${tiles}</div></div>`;
   }).join('');
-  if (reduce) $$('.track').forEach(t => t.style.animation = 'none');
   $$('#cols video').forEach(v => tileObs.observe(v));
 }
 $('#hl').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; $$('#hl button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); build(); });

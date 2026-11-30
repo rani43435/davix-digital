@@ -542,10 +542,9 @@ document.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key 
 
 // videos: play only while visible
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const vidObs = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !v.dataset.paused && !reduce) { v.play().catch(() => {}); } else v.pause(); }), {threshold: .25});
+const vidObs = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !v.dataset.paused) { v.play().catch(() => {}); } else v.pause(); }), {threshold: .25});
 function observeVideos() { $$('video[data-auto]').forEach(v => { if (!v.dataset.obs) { v.dataset.obs = 1; v.preload = 'metadata'; vidObs.observe(v); } }); }
 observeVideos();
-if (reduce) $('#heroVid').pause();
 const PLAY = '<svg viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg>', PAUSE = '<svg viewBox="0 0 16 16"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>';
 $$('[data-toggle]').forEach(b => b.addEventListener('click', () => { const v = document.getElementById(b.dataset.toggle); if (v.paused) { delete v.dataset.paused; v.play().catch(()=>{}); b.innerHTML = PAUSE; b.setAttribute('aria-label','Pause video'); } else { v.dataset.paused = 1; v.pause(); b.innerHTML = PLAY; b.setAttribute('aria-label','Play video'); } }));
 

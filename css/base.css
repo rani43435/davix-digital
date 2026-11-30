@@ -73,4 +73,4 @@ footer{background:#000;color:var(--light);margin-top:clamp(80px,9vw,140px);font-
 .play{position:absolute;left:20px;bottom:20px;z-index:3}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}.rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
