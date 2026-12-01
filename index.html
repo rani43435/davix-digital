@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Mr+Dafoe&display=swap" rel="stylesheet">
 <style>
 /* Layout and rhythm follow the reference model page section by section:
-   hero (video + script name + side-profile model) → key figures → script title + story collage →
+   hero (video + script name) → key figures → script title + story collage →
    highlights slider → package card → detail explorer → full-bleed film → dark tabbed performance →
    split feature → dark "hold to play" card → 2×2 image cards → wide feature card → compare slider →
    accordion + two cards → black footer. All media is David's own work. */
@@ -79,13 +79,12 @@ h1,h2,h3{font-weight:400;margin:0;letter-spacing:-.01em;text-wrap:balance}
 /* hero */
 .hero{position:relative;background:#fff;overflow:hidden}
 .hero .stage{position:relative;height:min(50vw,760px);min-height:420px}
-.hero .bg{position:absolute;inset:0 0 27% 0;overflow:hidden;background:#000}
+.hero .bg{position:absolute;inset:0;overflow:hidden;background:#000}
 .hero .bg video{width:100%;height:100%;object-fit:cover;opacity:.7;filter:blur(1.5px) saturate(.9);transform:scale(1.03)}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 70%,rgba(0,0,0,.25) 100%)}
 .hero .name-script{position:absolute;left:0;right:0;top:9%;text-align:center;color:#fff;font-size:clamp(6rem,17vw,15rem);z-index:2;pointer-events:none;transform:rotate(-4deg)}
-.hero model-viewer{position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:min(96vw,1400px);height:74%;z-index:3;background:transparent;--poster-color:transparent}
-.hero .pp{bottom:calc(27% + 20px)}
-.hero .info{text-align:center;padding:12px var(--gut) 0}
+.hero .pp{bottom:20px}
+.hero .info{text-align:center;padding:48px var(--gut) 0}
 .chip{display:inline-block;background:var(--grey);border-radius:6px;padding:2px 10px;font-size:14px;margin:8px 0 14px}
 .price{font-size:14px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;align-items:center}
 .price i{width:1px;height:16px;background:var(--grey2)}
@@ -94,13 +93,13 @@ h1,h2,h3{font-weight:400;margin:0;letter-spacing:-.01em;text-wrap:balance}
 
 /* key figures */
 .figs{padding:clamp(80px,9vw,140px) 0}
-.figs .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.figs .grid>.rv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px}
+.figs .btns{grid-column:1/-1}
 .fig{margin-bottom:44px}
 .fig .n{font-size:clamp(3rem,4.2vw,3.5rem);line-height:1}
 .fig .n small{font-size:1.27rem;margin-left:6px}
 .fig .l{font-size:14px;margin-top:8px;max-width:30ch}
-.figs model-viewer{width:100%;aspect-ratio:4/3;height:auto;background:transparent;--poster-color:transparent}
-@media(max-width:900px){.figs .grid{grid-template-columns:1fr}.figs model-viewer{order:-1}}
+@media(max-width:900px){.figs .grid>.rv{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 
 /* script title + story */
 .title-script{text-align:center;font-size:clamp(5rem,10vw,9rem);margin:clamp(40px,6vw,90px) 0 clamp(16px,2vw,28px);transform:rotate(-3deg)}
@@ -269,7 +268,7 @@ footer{background:#000;color:var(--light);margin-top:clamp(80px,9vw,140px);font-
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-@media(max-width:700px){.hero .stage{height:78vw;min-height:0}.hero .bg{bottom:30%}.hero model-viewer{height:70%;bottom:0}.hero .pp{bottom:calc(30% + 12px)}.top .wordmark{font-size:12px;letter-spacing:.24em;text-indent:.24em}.top .right a:first-child{display:none}.hero .pp{top:84px;bottom:auto!important}.menu-btn span{display:none}.hero .btns .btn{flex:1 1 100%}}
+@media(max-width:700px){.hero .stage{height:78vw;min-height:0}.top .wordmark{font-size:12px;letter-spacing:.24em;text-indent:.24em}.top .right a:first-child{display:none}.hero .pp{bottom:12px}.menu-btn span{display:none}.hero .btns .btn{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -307,7 +306,6 @@ footer{background:#000;color:var(--light);margin-top:clamp(80px,9vw,140px);font-
   <div class="stage">
     <div class="bg"><video id="heroVid" src="v/Bx6KsnvjV8m.mp4" poster="v/Bx6KsnvjV8m.jpg" autoplay muted loop playsinline></video></div>
     <div class="name-script script">Davix</div>
-    <model-viewer src="models/car.glb" alt="Sports car, side profile" camera-orbit="90deg 86deg 58%" field-of-view="14deg" disable-zoom disable-pan disable-tap interaction-prompt="none" shadow-intensity="1.2" shadow-softness=".6" exposure="1.05" environment-image="neutral" loading="eager"></model-viewer>
     <button class="pp" data-toggle="heroVid" aria-label="Pause video"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg></button>
   </div>
   <div class="info">
@@ -332,7 +330,6 @@ footer{background:#000;color:var(--light);margin-top:clamp(80px,9vw,140px);font-
     <div class="fig"><div class="n">4<small>tools</small> / 1<small>pipeline</small></div><div class="l">From precise modelling and CAD to final grade, all in one hand</div></div>
     <div class="btns"><a class="btn b-dark" href="work.html">All projects</a><a class="btn b-grey" href="#pipeline">The pipeline</a></div>
   </div>
-  <model-viewer src="models/car.glb" alt="Sports car, front view" camera-orbit="180deg 84deg 60%" field-of-view="18deg" disable-zoom disable-pan interaction-prompt="none" camera-controls shadow-intensity="1" environment-image="neutral" loading="lazy"></model-viewer>
 </div></section>
 
 <section class="wrap" id="about">
@@ -444,11 +441,10 @@ footer{background:#000;color:var(--light);margin-top:clamp(80px,9vw,140px);font-
       <div><h5>Contact</h5><ul><li><a href="mailto:info@davixdigital.com">info@davixdigital.com</a></li></ul></div>
       <div><h5>Social</h5><ul><li><a href="https://www.instagram.com/_davixdigital/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/davixdigital" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.tiktok.com/@davixdigital" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@davixdigital" target="_blank" rel="noopener">YouTube</a></li></ul></div>
     </div>
-    <div class="legal"><span>© 2026 Davix Digital. All renders and films by David.</span><span>3D car: Ferrari 458 Italia model via three.js examples (CC BY 4.0)</span></div>
+    <div class="legal"><span>© 2026 Davix Digital. All renders and films by David.</span></div>
   </div>
 </footer>
 
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
 <script>
 {
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -581,9 +577,6 @@ const rvObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersect
 const watchRv = () => $$('.rv:not(.in)').forEach(el => rvObs.observe(el));
 
 renderPipe(0); renderCmp('films'); setCat('all');
-const heroMv = document.querySelector('.hero model-viewer'), figMv = document.querySelector('.figs model-viewer');
-const fitMv = () => { const m = innerWidth < 700; heroMv.setAttribute('camera-orbit', m ? '90deg 86deg 88%' : '90deg 86deg 56%'); figMv.setAttribute('camera-orbit', m ? '180deg 84deg 88%' : '180deg 84deg 60%'); };
-fitMv(); addEventListener('resize', fitMv);
 dots($('#hlRail'), $('#hlDots'));
 observeVideos(); watchRv();
 }
